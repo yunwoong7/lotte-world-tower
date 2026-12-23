@@ -226,7 +226,7 @@ Three details from the structural designers' presentation, each with the closest
 | **Astra 6.3 · 0:28.4** | **Opus 5.6 · 0:26.5** |
 | [![Astra 6.3: floor beams](docs/media/compare/plan-beams-astra-6.3.jpg)](docs/media/compare/plan-beams-astra-6.3.jpg) | [![Opus 5.6: floor beams](docs/media/compare/plan-beams-opus-5.6.jpg)](docs/media/compare/plan-beams-opus-5.6.jpg) |
 
-In the plan, the beams (2) run straight from the core wall (3) to the edge and turn diagonal only at the corners. Astra 6.2 sets one such beam between the core and a mega-column (1) on the 35th floor, although the beams in its whole-tower model fan out from the centre. Astra 6.3 fans 32 beams out from the centre on every floor. Opus 5.6 follows the plan up to the 76th floor. For the 74th to the 101st floor the design has [flat slabs without beams][p18], and none of the three films shows that.
+In the plan, the beams (2) run straight from the core wall (3) to the edge and turn diagonal only at the corners. Astra 6.2 sets one such beam between the core and a mega-column (1) on the 35th floor, although the beams in its whole-tower model fan out from the centre. Astra 6.3 fans 32 beams out from the centre on every floor. Opus 5.6 follows the plan up to the 76th floor. For the 74th to the 101st floor the design has [flat slabs with beams only around the perimeter][p18], and none of the three films shows that.
 
 ### The deck before the pour
 

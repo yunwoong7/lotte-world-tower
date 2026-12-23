@@ -26,7 +26,7 @@ The same eleven stages of construction are set side by side below, followed by t
 | People | Two close scenes, with modelled faces and fingers | Simple figures, mostly from behind | Six close scenes, with simulated clothing |
 | Captions | 14, Korean and English | 11 dates, then an end title in Korean and English | 15, Korean with (English), then an end title |
 | Sound | All synthesised, −23.7 LUFS | Public-domain recording and synthesis, −22.5 LUFS | All synthesised, −15.0 LUFS |
-| Render time, all machines added up | 76.9 hours | 56.0 hours | 43.1 hours |
+| Working time | About 8 hours | About 8 hours | About 8 hours |
 | Editable scene | [Blender file](https://github.com/yunwoong7/lotte-world-tower/releases/download/v1.0/lotte-world-tower-astra-6.2.blend), 230 MB | [Blender file](https://github.com/yunwoong7/lotte-world-tower/releases/download/v1.0/lotte-world-tower-astra-6.3.blend), 99 MB | None. The code builds each shot from scratch |
 | Production notes (Korean) | [Astra 6.2](versions/astra-6.2/README.md) | [Astra 6.3](versions/astra-6.3/README.md) | [Opus 5.6](versions/opus-5.6/README.md) |
 
@@ -270,7 +270,7 @@ Drawings: Jong-Ho Kim, Chang Minwoo Structural Consultants, *Structural Design o
 | Python code | 67 files, 995 KB | 14 files, 203 KB | 50 files, 592 KB |
 | Built from | Its own earlier versions, revised over several rounds | New scenes. Research notes, photographs, surface scans and body data are shared with 6.2 | New models and code. Drawings, research notes and site photographs were used only for reference |
 
-All three films were rendered at 3840 × 2160 on AWS GPUs, with the AgX view transform and Open Image Denoise. The times cover only the frames that ended up in each film, without test renders. Astra 6.2 was rendered in ten rounds, and with the frames that were replaced later they add up to [214.1 hours for 10,558 frames](versions/astra-6.2/build/render-times.csv). The GPUs, the sample counts and the scenes all differ, so these times do not show which film renders faster.
+All three films were rendered at 3840 × 2160 on AWS GPUs, with the AgX view transform and Open Image Denoise. The times cover only the frames that ended up in each film, without test renders. Many GPUs rendered at the same time, so the actual wait was much shorter. Astra 6.2 was rendered in ten rounds, and with the frames that were replaced later they add up to [214.1 hours for 10,558 frames](versions/astra-6.2/build/render-times.csv). The GPUs, the sample counts and the scenes all differ, so these times do not show which film renders faster.
 
 ## Strengths and weaknesses
 

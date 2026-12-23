@@ -26,7 +26,7 @@
 | 사람 | 클로즈업 두 장면, 얼굴과 손가락까지 제작 | 단순한 형태, 주로 뒷모습 | 클로즈업 여섯 장면, 옷은 천 시뮬레이션 |
 | 자막 | 한글과 영어 14개 | 날짜 11개, 마지막 제목은 한글과 영어 | 한글 + (영어) 15개와 마지막 제목 |
 | 소리 | 전부 합성음, −23.7 LUFS | 퍼블릭 도메인 녹음과 합성음, −22.5 LUFS | 전부 합성음, −15.0 LUFS |
-| 렌더링 시간 (장비 합계) | 76.9시간 | 56.0시간 | 43.1시간 |
+| 작업 시간 | 약 8시간 | 약 8시간 | 약 8시간 |
 | Blender 원본 | [Blender 파일](https://github.com/yunwoong7/lotte-world-tower/releases/download/v1.0/lotte-world-tower-astra-6.2.blend), 230MB | [Blender 파일](https://github.com/yunwoong7/lotte-world-tower/releases/download/v1.0/lotte-world-tower-astra-6.3.blend), 99MB | 없음 (컷마다 코드로 장면 생성) |
 | 제작 노트 | [Astra 6.2](../versions/astra-6.2/README.md) | [Astra 6.3](../versions/astra-6.3/README.md) | [Opus 5.6](../versions/opus-5.6/README.md) |
 
@@ -270,7 +270,7 @@ Astra 6.2의 제작 노트에 인용된 [2015년 3월 23일 현장 취재 기사
 | Python 코드 | 67개, 995KB | 14개, 203KB | 50개, 592KB |
 | 출발점 | 이전에 만든 버전을 여러 차례 수정 | 장면은 새로 만들고 조사 기록, 사진, 표면 스캔, 인체 자료는 6.2와 공유 | 모델과 코드를 새로 만들고 도면, 조사 기록, 현장 사진은 참고만 함 |
 
-세 영상 모두 AWS GPU에서 3840 × 2160으로 렌더링했고, AgX와 Open Image Denoise를 썼습니다. 시간은 완성본에 들어간 프레임만 더한 값이고, 시험 렌더링은 뺐습니다. 6.2는 렌더링을 열 차례 했고, 나중에 교체한 프레임까지 더하면 [10,558프레임에 214.1시간](../versions/astra-6.2/build/render-times.csv)입니다. GPU와 샘플 수, 장면이 모두 다르므로 이 시간만으로 어느 영상이 더 빨리 렌더링되는지 비교할 수는 없습니다.
+세 영상 모두 AWS GPU에서 3840 × 2160으로 렌더링했고, AgX와 Open Image Denoise를 썼습니다. 시간은 완성본에 들어간 프레임만 더한 값이고, 시험 렌더링은 뺐습니다. 여러 GPU에서 동시에 렌더링했기 때문에 실제로 걸린 시간은 이보다 훨씬 짧습니다. 6.2는 렌더링을 열 차례 했고, 나중에 교체한 프레임까지 더하면 [10,558프레임에 214.1시간](../versions/astra-6.2/build/render-times.csv)입니다. GPU와 샘플 수, 장면이 모두 다르므로 이 시간만으로 어느 영상이 더 빨리 렌더링되는지 비교할 수는 없습니다.
 
 ## 잘된 점과 아쉬운 점
 

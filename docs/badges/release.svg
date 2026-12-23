@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="22" viewBox="0 0 95 22" role="img" aria-labelledby="title">
+  <title id="title">Release v1.0</title>
+  <clipPath id="edges"><rect width="95" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#edges)">
+    <rect width="58" height="22" fill="#343a40"/>
+    <rect x="58" width="37" height="22" fill="#276184"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+    <text x="29" y="15">Release</text>
+    <text x="76.5" y="15">v1.0</text>
+  </g>
+</svg>

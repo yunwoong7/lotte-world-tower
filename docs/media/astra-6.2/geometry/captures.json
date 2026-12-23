@@ -1,0 +1,105 @@
+{
+  "master": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+  "master_sha256": "d2c0a6380a7ee5740df100b64b5872e62f7f0629b3c0b7af897ce74ea57ed98f",
+  "master_wh": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "video_time_base": "1/12288",
+  "frame_numbering": "1-based programme frames",
+  "crop_origin": "top left of the decoded 4K frame",
+  "resampling": "Lanczos",
+  "images": [
+    {
+      "file": "office-framing-0676.jpg",
+      "programme_frame": 676,
+      "native_frame": 1892,
+      "pts": 345600,
+      "seconds": 28.125,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "image_wh": [
+        1440,
+        810
+      ],
+      "sha256": "1b1766959967ec2574c5a9cabd24b3f0db5da663ffc233cf117e046e4dcd76bb"
+    },
+    {
+      "file": "truss-deck-detail-0965.jpg",
+      "programme_frame": 965,
+      "native_frame": 2037,
+      "pts": 493568,
+      "seconds": 40.166666667,
+      "crop_xywh": [
+        960,
+        600,
+        2400,
+        1350
+      ],
+      "image_wh": [
+        1440,
+        810
+      ],
+      "sha256": "d0de645fac2c34b50122ccf4ae1facfee7699fc56c88d5c5b6f8bd65f5a7ae27"
+    },
+    {
+      "file": "crown-diagrid-1934.jpg",
+      "programme_frame": 1934,
+      "native_frame": 630,
+      "pts": 989696,
+      "seconds": 80.541666667,
+      "crop_xywh": [
+        1320,
+        440,
+        1200,
+        1680
+      ],
+      "image_wh": [
+        900,
+        1260
+      ],
+      "sha256": "a1e5dfcc0a554e5ddef69c63539fb703b834e5a7f6d41230287656a3408ddcfc"
+    },
+    {
+      "file": "crown-context-1934.jpg",
+      "programme_frame": 1934,
+      "native_frame": 630,
+      "pts": 989696,
+      "seconds": 80.541666667,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "image_wh": [
+        1440,
+        810
+      ],
+      "annotation": {
+        "type": "crop_outline",
+        "detail_file": "crown-diagrid-1934.jpg",
+        "source_xywh": [
+          1320,
+          440,
+          1200,
+          1680
+        ],
+        "output_xywh": [
+          495,
+          165,
+          450,
+          630
+        ],
+        "colour": "#FFD367",
+        "description": "The outlined rectangle marks the exact field of the linked crown diagrid enlargement."
+      },
+      "sha256": "ea82adc0df7586caf28d7b53c341ea644c70bc744638376a6627c98d37973666"
+    }
+  ]
+}

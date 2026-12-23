@@ -1,0 +1,83 @@
+{
+  "source": {
+    "author": "Jong-Ho Kim (김종호)",
+    "affiliation": "Chang Minwoo Structural Consultants",
+    "presentation": "롯데월드타워 구조설계",
+    "series": "MIDAS SQUARE 24",
+    "pdf_url": "https://2495902.fs1.hubspotusercontent-na1.net/hubfs/2495902/MIDAS%20SQUARE%2024%20%EA%B8%B0%EC%88%A0%EC%84%B8%EC%85%98/%EA%B1%B4%EC%B6%95/%EA%B1%B4%EC%B6%95_%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EA%B5%AC%EC%A1%B0%EC%84%A4%EA%B3%84_%EA%B9%80%EC%A2%85%ED%98%B8%20%ED%9A%8C%EC%9E%A5_24.pdf",
+    "source_pdf_sha256": "7911603890b9ca278672b829fc94e08cfcc43bd92e11f682f7f4becb5373264a",
+    "credits_on_slides": "© MIDAS IT Co., Ltd. · Chang Minwoo Structural Consultants",
+    "reuse_note": "The slides carry a copyright notice. No open-licence statement was identified on the cited plates."
+  },
+  "note": "Small captures of parts of the slides, with numbers added for the text. source_crop_ltrb_px is [left, top, right, bottom] in the image embedded in the PDF, from its top-left corner.",
+  "size_px": [
+    640,
+    360
+  ],
+  "captures": [
+    {
+      "file": "office-plan.png",
+      "pdf_page": 14,
+      "printed_slide": 12,
+      "source_figure": "Office Level",
+      "embedded_image_px": [
+        841,
+        829
+      ],
+      "source_crop_ltrb_px": [
+        4,
+        160,
+        407,
+        419
+      ],
+      "marks": {
+        "1": "Mega-column",
+        "2": "Steel beam",
+        "3": "Core wall"
+      },
+      "changes": "cropped, numbers added"
+    },
+    {
+      "file": "office-deck.png",
+      "pdf_page": 14,
+      "printed_slide": 12,
+      "source_figure": "Office Level",
+      "embedded_image_px": [
+        284,
+        57
+      ],
+      "source_crop_ltrb_px": [
+        60,
+        0,
+        193,
+        57
+      ],
+      "marks": {
+        "1": "Slab thickness, 130 mm",
+        "2": "Deck truss"
+      },
+      "changes": "cropped, thickness line and numbers added"
+    },
+    {
+      "file": "lantern-diagrid.png",
+      "pdf_page": 32,
+      "printed_slide": 30,
+      "source_figure": "Lantern",
+      "embedded_image_px": [
+        1180,
+        990
+      ],
+      "source_crop_ltrb_px": [
+        270,
+        603,
+        1020,
+        986
+      ],
+      "marks": {
+        "1": "Diagonal column",
+        "2": "Floor-edge steel"
+      },
+      "changes": "cropped, numbers added"
+    }
+  ]
+}

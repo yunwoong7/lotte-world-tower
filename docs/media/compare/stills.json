@@ -1,0 +1,483 @@
+{
+  "frame_numbering": "1-based programme frames, 24 fps",
+  "image_wh": [
+    1280,
+    720
+  ],
+  "masters_sha256": {
+    "versions/astra-6.2/film/Seoul 555 - 4K.mp4": "d2c0a6380a7ee5740df100b64b5872e62f7f0629b3c0b7af897ce74ea57ed98f",
+    "versions/astra-6.3/film/Jamsil - 4K.mp4": "7ce24d66dfb3ba8750e060041c21b70caace2ea62c889c90a81b63e586c67863",
+    "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4": "24bb51f6067fa180fc690bed1b16487bfa0375c333014496d732a87dc2a6f32b",
+    "versions/opus-5.6/film/한 층씩 - 4K.mp4": "dc3d9333c91fc7aa364cc6f4cf33aee7d36baa592f75dc13a844bb2133236167"
+  },
+  "images": [
+    {
+      "file": "excavation-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 95,
+      "seconds": 3.917,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "excavation-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 150,
+      "seconds": 6.208,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "excavation-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 109,
+      "seconds": 4.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "foundation-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 351,
+      "seconds": 14.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "foundation-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 390,
+      "seconds": 16.208,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "foundation-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 289,
+      "seconds": 12.0,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "formwork-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 587,
+      "seconds": 24.417,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "formwork-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 731,
+      "seconds": 30.417,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "formwork-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 541,
+      "seconds": 22.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "beam-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 661,
+      "seconds": 27.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "beam-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 807,
+      "seconds": 33.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "beam-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 927,
+      "seconds": 38.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crew-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 1559,
+      "seconds": 64.917,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crew-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 887,
+      "seconds": 36.917,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crew-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 1093,
+      "seconds": 45.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "core-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 1345,
+      "seconds": 56.0,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "core-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 1374,
+      "seconds": 57.208,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "core-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 803,
+      "seconds": 33.417,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "floor-100-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 1292,
+      "seconds": 53.792,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "floor-100-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 1296,
+      "seconds": 53.958,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "floor-100-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 1554,
+      "seconds": 64.708,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crown-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 1897,
+      "seconds": 79.0,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crown-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 1671,
+      "seconds": 69.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "crown-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 1729,
+      "seconds": 72.0,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "glazing-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 2055,
+      "seconds": 85.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "glazing-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 1095,
+      "seconds": 45.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "glazing-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 1887,
+      "seconds": 78.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "completion-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 2245,
+      "seconds": 93.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "completion-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 2031,
+      "seconds": 84.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "completion-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 2166,
+      "seconds": 90.208,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "opening-eve-astra-6.2.jpg",
+      "film": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "frame": 2545,
+      "seconds": 106.0,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "opening-eve-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 2118,
+      "seconds": 88.208,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "opening-eve-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K.mp4",
+      "frame": 2439,
+      "seconds": 101.583,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "plan-beams-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 683,
+      "seconds": 28.417,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "plan-beams-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 637,
+      "seconds": 26.5,
+      "crop_xywh": [
+        0,
+        0,
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "deck-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 851,
+      "seconds": 35.417,
+      "crop_xywh": [
+        0,
+        1000,
+        2060,
+        1160
+      ]
+    },
+    {
+      "file": "deck-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 865,
+      "seconds": 36.0,
+      "crop_xywh": [
+        1920,
+        1080,
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "lantern-astra-6.3.jpg",
+      "film": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "frame": 1676,
+      "seconds": 69.792,
+      "crop_xywh": [
+        1220,
+        120,
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "lantern-opus-5.6.jpg",
+      "film": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "frame": 1777,
+      "seconds": 74.0,
+      "crop_xywh": [
+        560,
+        360,
+        2880,
+        1620
+      ]
+    }
+  ]
+}

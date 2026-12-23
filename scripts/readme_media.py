@@ -116,7 +116,7 @@ WORDS = {
     "en": dict(font="Pretendard", face=PRETENDARD, ground="Below ground", frame="Structure", facade="Façade", complete="Completed tower",
                eve="Eve of opening", archive="Archive photograph", length="{m}:{s:02d}", tail=" + 3 s of sound",
                cuts="{n} cuts", mean="{v:.1f} s per cut on average"),
-    "ko": dict(font="Pretendard", face=PRETENDARD, ground="지하 공사", frame="골조", facade="유리 외장", complete="준공한 모습",
+    "ko": dict(font="Pretendard", face=PRETENDARD, ground="지하 공사", frame="골조", facade="유리 외장", complete="완공된 모습",
                eve="개장 전야", archive="기록 사진", length="{m}분 {s}초", tail=" + 소리 3초",
                cuts="{n}컷", mean="한 컷 평균 {v:.1f}초"),
     "ja": dict(font="Hiragino Sans", face="/System/Library/Fonts/ヒラギノ角ゴシック W3.ttc", ground="地下工事", frame="躯体", facade="ガラス外装", complete="竣工後",

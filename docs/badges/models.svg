@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="249" height="22" viewBox="0 0 249 22" role="img" aria-labelledby="title">
+  <title id="title">Made with Astra 6.2, Astra 6.3 and Opus 5.6</title>
+  <clipPath id="edges"><rect width="249" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#edges)">
+    <rect width="69" height="22" fill="#343a40"/>
+    <rect x="69" width="180" height="22" fill="#594184"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+    <text x="34.5" y="15">Made with</text>
+    <text x="159" y="15">Astra 6.2 · Astra 6.3 · Opus 5.6</text>
+  </g>
+</svg>

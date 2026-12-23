@@ -1,0 +1,112 @@
+{
+  "compared_approved_fcurves": 5479,
+  "unmodified_native_frames_sampled": 214,
+  "maximum_difference_above_1e-6": [],
+  "states": {
+    "2196": {
+      "floor": 34,
+      "advance": 0,
+      "glass": 10,
+      "mega_column": 37,
+      "camera": "Growth 05 · 철근을 덮는 슬래브 콘크리트"
+    },
+    "2197": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Growth 06 · 반복된 작업층과 백 번째 바닥"
+    },
+    "2220": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Growth 06 · 반복된 작업층과 백 번째 바닥"
+    },
+    "2257": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Growth 07 · 석촌호수에서 본 100층"
+    },
+    "2352": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Growth 07 · 석촌호수에서 본 100층"
+    },
+    "2353": {
+      "floor": 34,
+      "advance": 0,
+      "glass": 10,
+      "mega_column": 37,
+      "camera": "Edition 01a · 35층 보의 받침 발판"
+    },
+    "2784": {
+      "floor": 123,
+      "advance": 0,
+      "glass": 123,
+      "mega_column": 106,
+      "camera": "Glass 02 · 유리 안쪽에서 잠실로"
+    },
+    "2785": {
+      "floor": 35,
+      "advance": 39,
+      "glass": 22,
+      "mega_column": 35,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2807": {
+      "floor": 35,
+      "advance": 39,
+      "glass": 22,
+      "mega_column": 35,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2836": {
+      "floor": 49,
+      "advance": 55,
+      "glass": 36,
+      "mega_column": 49,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2864": {
+      "floor": 63,
+      "advance": 71,
+      "glass": 51,
+      "mega_column": 63,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2885": {
+      "floor": 63,
+      "advance": 71,
+      "glass": 51,
+      "mega_column": 63,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2913": {
+      "floor": 74,
+      "advance": 84,
+      "glass": 63,
+      "mega_column": 74,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2944": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    },
+    "2976": {
+      "floor": 87,
+      "advance": 100,
+      "glass": 78,
+      "mega_column": 87,
+      "camera": "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    }
+  }
+}

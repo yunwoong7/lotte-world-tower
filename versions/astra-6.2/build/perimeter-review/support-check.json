@@ -1,0 +1,94 @@
+{
+  "source_file": "src/perimeter_support.py",
+  "sha256": "35e86e451215887944f4cdfed681ea7702bfb94aae80930cdd0b9d74de2e3741",
+  "added_meshes": 26,
+  "camera_stages": [
+    [
+      [
+        1585,
+        1836
+      ]
+    ],
+    [
+      [
+        1837,
+        2196
+      ],
+      [
+        2353,
+        2496
+      ]
+    ]
+  ],
+  "muted_sources": {
+    "Climbing screens | ACS and edge platforms L018": "original visibility preserved outside its target intervals",
+    "Perimeter work enclosure | lift L016": "original visibility preserved outside its target intervals",
+    "Climbing rig | starter cage and exposed braces L018": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L008": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L010": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L012": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L014": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L016": "original visibility preserved outside its target intervals",
+    "Climbing screens | ACS and edge platforms L036": "original visibility preserved outside its target intervals",
+    "Perimeter work enclosure | lift L034": "original visibility preserved outside its target intervals",
+    "Climbing rig | starter cage and exposed braces L036": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L026": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L028": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L030": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L032": "original visibility preserved outside its target intervals",
+    "Deck cycle | temporary edge rails, toe boards and landed bundles L034": "original visibility preserved outside its target intervals"
+  },
+  "floor_contacts": {
+    "Floor system | L008 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 39.54090881347656
+    },
+    "Floor system | L010 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 3.814697265625e-06,
+      "slab_z": 49.19545364379883
+    },
+    "Floor system | L012 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 58.849998474121094
+    },
+    "Floor system | L014 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 67.8499984741211
+    },
+    "Floor system | L016 slab and perimeter girders": {
+      "count": 236,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 76.8499984741211
+    },
+    "Floor system | L026 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 7.62939453125e-06,
+      "slab_z": 121.8499984741211
+    },
+    "Floor system | L028 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 130.85000610351562
+    },
+    "Floor system | L030 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 139.85000610351562
+    },
+    "Floor system | L032 slab and perimeter girders": {
+      "count": 204,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 148.85000610351562
+    },
+    "Floor system | L034 slab and perimeter girders": {
+      "count": 220,
+      "max_vertical_error_metres": 0.0,
+      "slab_z": 157.85000610351562
+    }
+  },
+  "all_anchor_count": 2088
+}

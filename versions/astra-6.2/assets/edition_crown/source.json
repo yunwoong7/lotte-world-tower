@@ -1,0 +1,26 @@
+{
+  "asset": "Metal Plate",
+  "author": "Rob Tuytel",
+  "licence": "CC0 1.0",
+  "page": "https://polyhaven.com/a/metal_plate",
+  "maps": {
+    "diff": {
+      "file": "metal_plate_diff_4k.jpg",
+      "size": 9734135,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/metal_plate/metal_plate_diff_4k.jpg",
+      "sha256": "400ca39b8a01084ad23b2a0754e7efe84cad24bf415f25f318f450298e54bd4b"
+    },
+    "rough": {
+      "file": "metal_plate_rough_4k.jpg",
+      "size": 11570576,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/metal_plate/metal_plate_rough_4k.jpg",
+      "sha256": "20a839c3f98e0ef8181a5914d99db689c13a7744f5f9cb615eaa873ac41a382c"
+    },
+    "disp": {
+      "file": "metal_plate_disp_4k.jpg",
+      "size": 3292732,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/metal_plate/metal_plate_disp_4k.jpg",
+      "sha256": "90b05730a0c50d1d008b4480706483cdddddbf629ae4d2e6c74b853ff7f71a5b"
+    }
+  }
+}

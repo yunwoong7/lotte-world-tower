@@ -1,0 +1,329 @@
+{
+  "sha256": "19e76ec591dc4ffd621868c84b62466649ed9e69469954a573ecf6e7963ec062",
+  "sound_sha256": "3b9a9a48056094ac7390e36341dd683fea6b373adcf66cd398718f49c7165ad2",
+  "blender": "5.2.2 LTS",
+  "packed_images": 30,
+  "objects": 4501,
+  "mesh_polygons": 2791825,
+  "file_bytes": 225140062,
+  "fps": 24,
+  "programme_frames": 2504,
+  "native_extent": 2784,
+  "picture_strips": [
+    {
+      "program": [
+        1,
+        102
+      ],
+      "native": [
+        1,
+        102
+      ],
+      "label": "잠실 굴착"
+    },
+    {
+      "program": [
+        103,
+        270
+      ],
+      "native": [
+        1153,
+        1320
+      ],
+      "label": "기초 철근 결속"
+    },
+    {
+      "program": [
+        271,
+        368
+      ],
+      "native": [
+        103,
+        200
+      ],
+      "label": "매트 기초 타설"
+    },
+    {
+      "program": [
+        369,
+        788
+      ],
+      "native": [
+        1585,
+        2004
+      ],
+      "label": "코어와 35층 철골보"
+    },
+    {
+      "program": [
+        789,
+        932
+      ],
+      "native": [
+        2353,
+        2496
+      ],
+      "label": "35층 거치 접합"
+    },
+    {
+      "program": [
+        933,
+        1280
+      ],
+      "native": [
+        2005,
+        2352
+      ],
+      "label": "바닥판과 100층"
+    },
+    {
+      "program": [
+        1281,
+        1428
+      ],
+      "native": [
+        481,
+        628
+      ],
+      "label": "107층 작업과 상부 부재 안착"
+    },
+    {
+      "program": [
+        1429,
+        1572
+      ],
+      "native": [
+        2497,
+        2640
+      ],
+      "label": "열린 강관과 상부 접합부"
+    },
+    {
+      "program": [
+        1573,
+        1740
+      ],
+      "native": [
+        1321,
+        1488
+      ],
+      "label": "절단면에서 크라운으로"
+    },
+    {
+      "program": [
+        1741,
+        1902
+      ],
+      "native": [
+        629,
+        790
+      ],
+      "label": "철골 최고점과 외장 인양"
+    },
+    {
+      "program": [
+        1903,
+        2046
+      ],
+      "native": [
+        2641,
+        2784
+      ],
+      "label": "유리 유닛의 안쪽"
+    },
+    {
+      "program": [
+        2047,
+        2408
+      ],
+      "native": [
+        791,
+        1152
+      ],
+      "label": "준공과 개장 전야"
+    },
+    {
+      "program": [
+        2409,
+        2504
+      ],
+      "native": [
+        1489,
+        1584
+      ],
+      "label": "서호의 잔광"
+    }
+  ],
+  "camera_checks": [
+    [
+      1668,
+      "Growth 01 · 코어가 바닥보다 앞서다"
+    ],
+    [
+      1748,
+      "17B · Core rise inside the clear shaft"
+    ],
+    [
+      1776,
+      "17B · Core rise inside the clear shaft"
+    ],
+    [
+      1815,
+      "17 · The climbing shoe and the next lift"
+    ],
+    [
+      2353,
+      "Edition 01a · 35층 보의 받침 발판"
+    ],
+    [
+      2424,
+      "Edition 01b · 볼트와 소켓의 맞물림"
+    ],
+    [
+      2496,
+      "Edition 01b · 볼트와 소켓의 맞물림"
+    ],
+    [
+      2497,
+      "Crown · 열린 강관의 접합 턱을 따라서"
+    ],
+    [
+      2559,
+      "Crown · 열린 강관의 접합 턱을 따라서"
+    ],
+    [
+      2611,
+      "Crown · 열린 강관의 접합 턱을 따라서"
+    ],
+    [
+      2640,
+      "Crown · 열린 강관의 접합 턱을 따라서"
+    ],
+    [
+      2641,
+      "Glass 02 · 유리 안쪽에서 잠실로"
+    ],
+    [
+      2674,
+      "Glass 02 · 유리 안쪽에서 잠실로"
+    ],
+    [
+      2744,
+      "Glass 02 · 유리 안쪽에서 잠실로"
+    ],
+    [
+      2784,
+      "Glass 02 · 유리 안쪽에서 잠실로"
+    ],
+    [
+      1489,
+      "15 · The lights from the south bank"
+    ]
+  ],
+  "edit_markers": [
+    [
+      1,
+      "01 · The excavation"
+    ],
+    [
+      103,
+      "13 · At the rebar saddle"
+    ],
+    [
+      271,
+      "02 · The mat"
+    ],
+    [
+      369,
+      "Growth 01 · 코어가 바닥보다 앞서다"
+    ],
+    [
+      453,
+      "17 · The climbing shoe and the next lift"
+    ],
+    [
+      532,
+      "17B · Core rise inside the clear shaft"
+    ],
+    [
+      599,
+      "17 · Core rise, clear of landing"
+    ],
+    [
+      621,
+      "Growth 03 · From the core to the mega-column"
+    ],
+    [
+      789,
+      "Edition 01a · 35층 보의 받침 발판"
+    ],
+    [
+      825,
+      "Edition 01b · 볼트와 소켓의 맞물림"
+    ],
+    [
+      933,
+      "Growth 04 · 보 위의 데크와 전단 스터드"
+    ],
+    [
+      1003,
+      "Growth 05 · 철근을 덮는 슬래브 콘크리트"
+    ],
+    [
+      1125,
+      "Growth 06 · 반복된 작업층과 백 번째 바닥"
+    ],
+    [
+      1185,
+      "Growth 07 · 석촌호수에서 본 100층"
+    ],
+    [
+      1281,
+      "06 · 볼트를 조이는 철골공"
+    ],
+    [
+      1371,
+      "07 · The connection"
+    ],
+    [
+      1429,
+      "Crown · 열린 강관의 접합 턱을 따라서"
+    ],
+    [
+      1573,
+      "14 · From cut steel to the lantern"
+    ],
+    [
+      1741,
+      "08 · Topping out"
+    ],
+    [
+      1803,
+      "09 · Closing the skin"
+    ],
+    [
+      1903,
+      "Glass 02 · 유리 안쪽에서 잠실로"
+    ],
+    [
+      2047,
+      "10 · Blue hour"
+    ],
+    [
+      2157,
+      "11 · Rising light on the east elevation"
+    ],
+    [
+      2265,
+      "12 · Downwind of the gold crown"
+    ],
+    [
+      2409,
+      "15 · The lights from the south bank"
+    ]
+  ],
+  "max_samples": 384,
+  "min_samples": 32,
+  "max_bounces": 10,
+  "noise_threshold": 0.012000000104308128
+}

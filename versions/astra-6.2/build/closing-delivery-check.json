@@ -1,0 +1,68 @@
+{
+  "programme_frames": 2696,
+  "fps": 24,
+  "mix_sha256": "bf33feb2fe3c086b858901e210c555e7f4c6883e1ccf0b362b7191126851abfd",
+  "source_sha256": "eafe2761420e38354c6ac9d55ccef2109254e636f5ad22cd9a8a46284e4ccb47",
+  "artwork_manifest": "assets/ascent_titles/film.json",
+  "artwork_manifest_sha256": "d1e981ec659ac81a2b4d4e8b58f63279c2802497742b1d3c75983493e9039d94",
+  "packaged_titles": 14,
+  "source_verification": "build/closing-source/verification.json",
+  "verification": "build/closing-staged/verification.json",
+  "files": {
+    "Seoul 555 - 4K.mp4": {
+      "sha256": "d2c0a6380a7ee5740df100b64b5872e62f7f0629b3c0b7af897ce74ea57ed98f",
+      "frames": 2696,
+      "bytes": 383293373,
+      "size": [
+        3840,
+        2160
+      ],
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744"
+    },
+    "Seoul 555 - 1080p.mp4": {
+      "sha256": "5559854d605619a2ee3c6a348666c28f28ed106454006227f32e92825ac7004d",
+      "frames": 2696,
+      "bytes": 74116486,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744"
+    },
+    "Seoul 555 - Construction.mp4": {
+      "sha256": "2b3b60265ecdd976db34c3f531779fca6753241b40ea761dfa1885e1afeca0ad",
+      "frames": 1104,
+      "bytes": 26762948,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio_sha256": "12168870fe5825ea54f18b324f3468713e4a90f6a42ef455b7871e81c78a3636"
+    },
+    "Seoul 555 - 107F.mp4": {
+      "sha256": "6c667cc0b4f885a2b1807943f031fe184ba675c71ea91f0990c94fb811f08be9",
+      "frames": 90,
+      "bytes": 2136924,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio_sha256": "7ffc4510ede227782c8f9fcb6bcc365ff761d13b56dc024a78b4fecaadf9b9f4"
+    },
+    "Seoul 555 - Material Studies.mp4": {
+      "sha256": "c74ac869932dac9d80e994104be9f3de3ee88d063042ad5d23768b16383336cc",
+      "frames": 432,
+      "bytes": 10736635,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio_sha256": "f579e9712a255117ad47541e6c7ee6181e5fd8f1bd6e473f856f6d4c88f60113"
+    }
+  },
+  "ending_excerpt": {
+    "path": "build/closing-staged/Ending.mp4",
+    "frames": 240,
+    "sha256": "a58d9c15ef0d3cccef9db669fa2f03d0c1e61a91b5d1f74a71f557122bc068b3"
+  }
+}

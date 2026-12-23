@@ -1,0 +1,63 @@
+{
+  "note": "1-based programme frames at 24 fps. Crops are x, y, width, height in the 3840 x 2160 master.",
+  "phases": ["ground", "frame", "facade", "complete", "eve", "archive"],
+  "films": {
+    "astra-6.2": {
+      "label": "Astra 6.2",
+      "file": "versions/astra-6.2/film/Seoul 555 - 4K.mp4",
+      "end": 2696,
+      "cuts": [
+        [1, "ground"], [103, "ground"], [271, "ground"],
+        [369, "frame"], [453, "frame"], [532, "frame"], [599, "frame"], [621, "frame"], [789, "frame"],
+        [825, "frame"], [933, "frame"], [1003, "frame"], [1125, "frame"], [1317, "frame"], [1377, "frame"],
+        [1473, "frame"], [1563, "frame"], [1621, "frame"], [1765, "frame"], [1933, "frame"],
+        [1995, "facade"], [2095, "facade"], [2239, "complete"],
+        [2349, "eve"], [2457, "eve"], [2601, "eve"]
+      ]
+    },
+    "astra-6.3": {
+      "label": "Astra 6.3",
+      "file": "versions/astra-6.3/film/Jamsil - 4K.mp4",
+      "end": 2184,
+      "cuts": [
+        [1, "ground"], [97, "ground"], [217, "ground"], [313, "ground"], [433, "ground"],
+        [505, "archive"], [577, "frame"], [673, "frame"], [769, "frame"], [889, "frame"],
+        [1057, "facade"], [1153, "frame"], [1297, "frame"], [1393, "archive"],
+        [1465, "frame"], [1585, "frame"], [1681, "facade"], [1777, "facade"],
+        [1921, "complete"], [2041, "eve"]
+      ]
+    },
+    "opus-5.6": {
+      "label": "Opus 5.6",
+      "file": "versions/opus-5.6/film/한 층씩 - 4K (자막 없음).mp4",
+      "titled": "versions/opus-5.6/film/한 층씩 - 4K.mp4",
+      "end": 2472,
+      "cuts": [
+        [1, "ground"], [121, "ground"], [313, "frame"], [457, "frame"], [601, "frame"],
+        [841, "frame"], [1009, "frame"], [1153, "frame"], [1321, "frame"], [1489, "frame"],
+        [1657, "frame"], [1801, "facade"], [1993, "complete"], [2113, "eve"]
+      ]
+    }
+  },
+  "stages": [
+    {"id": "excavation", "frames": {"astra-6.2": 95, "astra-6.3": 150, "opus-5.6": 109}},
+    {"id": "foundation", "frames": {"astra-6.2": 351, "astra-6.3": 390, "opus-5.6": 289}},
+    {"id": "formwork", "frames": {"astra-6.2": 587, "astra-6.3": 731, "opus-5.6": 541}},
+    {"id": "beam", "frames": {"astra-6.2": 661, "astra-6.3": 807, "opus-5.6": 927}},
+    {"id": "crew", "frames": {"astra-6.2": 1559, "astra-6.3": 887, "opus-5.6": 1093}},
+    {"id": "core", "frames": {"astra-6.2": 1345, "astra-6.3": 1374, "opus-5.6": 803}},
+    {"id": "floor-100", "frames": {"astra-6.2": 1292, "astra-6.3": 1296, "opus-5.6": 1554}},
+    {"id": "crown", "frames": {"astra-6.2": 1897, "astra-6.3": 1671, "opus-5.6": 1729}},
+    {"id": "glazing", "frames": {"astra-6.2": 2055, "astra-6.3": 1095, "opus-5.6": 1887}},
+    {"id": "completion", "frames": {"astra-6.2": 2245, "astra-6.3": 2031, "opus-5.6": 2166}},
+    {"id": "opening-eve", "frames": {"astra-6.2": 2545, "astra-6.3": 2118, "opus-5.6": 2439}, "titled": true}
+  ],
+  "details": [
+    {"id": "plan-beams", "film": "astra-6.3", "frame": 683},
+    {"id": "plan-beams", "film": "opus-5.6", "frame": 637},
+    {"id": "deck", "film": "astra-6.3", "frame": 851, "crop": [0, 1000, 2060, 1160]},
+    {"id": "deck", "film": "opus-5.6", "frame": 865, "crop": [1920, 1080, 1920, 1080]},
+    {"id": "lantern", "film": "astra-6.3", "frame": 1676, "crop": [1220, 120, 1920, 1080]},
+    {"id": "lantern", "film": "opus-5.6", "frame": 1777, "crop": [560, 360, 2880, 1620]}
+  ]
+}

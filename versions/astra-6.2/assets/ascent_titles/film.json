@@ -1,0 +1,485 @@
+{
+  "size": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "frames": 2696,
+  "title_ko": "서울, 555미터",
+  "title_en": "Seoul, 555 Metres",
+  "chapters": {
+    "잠실 굴착": "Excavation in Jamsil",
+    "기초 철근 결속": "Tying the foundation rebar",
+    "매트 기초 타설": "Pouring the mat foundation",
+    "코어와 35층 철골보": "The core and the 35th-floor girder",
+    "35층 거치 접합": "Bolting the seated girder on the 35th floor",
+    "107층 작업과 상부 부재 안착": "Work on the 107th floor and setting the upper steel",
+    "열린 강관과 상부 접합부": "An open steel tube and its upper connection",
+    "절단면에서 크라운으로": "From the cut end to the crown",
+    "철골 최고점과 외장 인양": "Topping out and lifting the façade panels",
+    "유리 유닛의 안쪽": "The interior face of a glass panel",
+    "준공과 개장 전야": "Completion and the eve of opening",
+    "서호의 잔광": "Afterglow on the West Lake",
+    "35층 트러스 데크와 타설": "Truss deck and concrete on the 35th floor",
+    "35층에서 100층 코어까지": "From the 35th floor to the 100th-floor core",
+    "100층 코어와 작업층": "The 100th-floor core and the work deck"
+  },
+  "fade_to_black": [
+    2660,
+    2696
+  ],
+  "plates": [
+    {
+      "first": 16,
+      "last": 91,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 1590,
+      "height": 200,
+      "label": "2010.11.11 / 잠실, 롯데월드타워 건축허가 / Jamsil · Building permit issued for Lotte World Tower",
+      "file": "plate-0016.png",
+      "sha256": "b89dc68c25902bd4473652529c63757dc81d6b5f1da93f5d4070ce8d43ffd1d4",
+      "regions": {
+        "date": [
+          32,
+          53,
+          222,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          1068,
+          90
+        ],
+        "en": [
+          358,
+          120,
+          1557,
+          167
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 287,
+      "last": 345,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 1118,
+      "height": 200,
+      "label": "2011.06.04–05 / 기초 콘크리트 타설 / Pouring the concrete foundation",
+      "file": "plate-0287.png",
+      "sha256": "9bb57dae2cdefb679457f50b00f8bf6e72151d8344eccd67163ebbe8b766a8c5",
+      "regions": {
+        "date": [
+          32,
+          53,
+          322,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          832,
+          89
+        ],
+        "en": [
+          358,
+          120,
+          1085,
+          167
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 797,
+      "last": 874,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 688,
+      "height": 200,
+      "label": "35층 철골보 볼트 체결 / Bolting the 35th-floor girder",
+      "file": "plate-0797.png",
+      "sha256": "339865d54e36d0313273e9571c8ec73f2eadb1febfd46050c24edfa7ea56198b",
+      "regions": {
+        "ko": [
+          32,
+          32,
+          589,
+          89
+        ],
+        "en": [
+          32,
+          120,
+          656,
+          167
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 940,
+      "last": 1021,
+      "fade_in": 5,
+      "fade_out": 5,
+      "x": 160,
+      "y": 1784,
+      "width": 700,
+      "height": 190,
+      "label": "35층 트러스 데크 / Truss deck on the 35th floor",
+      "file": "plate-0940.png",
+      "sha256": "03e30d1f8c93f06838443916a65930aee4d8ac6f2433a530f09d520c8b3ce116",
+      "regions": {
+        "ko": [
+          32,
+          32,
+          462,
+          89
+        ],
+        "en": [
+          32,
+          120,
+          667,
+          158
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1130,
+      "last": 1181,
+      "fade_in": 5,
+      "fade_out": 5,
+      "x": 160,
+      "y": 1784,
+      "width": 692,
+      "height": 190,
+      "label": "35층 작업 바닥 / Work deck on the 35th floor",
+      "file": "plate-1130.png",
+      "sha256": "2c7f9427bcba13f3c6516195817ff1cd75c1d33c8ea7f70ccde40a1004da83a2",
+      "regions": {
+        "ko": [
+          32,
+          32,
+          407,
+          89
+        ],
+        "en": [
+          32,
+          120,
+          660,
+          158
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1203,
+      "last": 1259,
+      "fade_in": 5,
+      "fade_out": 5,
+      "x": 160,
+      "y": 1784,
+      "width": 838,
+      "height": 190,
+      "label": "2014.04.30 / 71층 · 높이 305m / 71st floor · 305 m",
+      "file": "plate-1203.png",
+      "sha256": "c781e3fd9af69ea573e8560e10dcb91fdd79cc5e47bf411d80d88793f81be40f",
+      "regions": {
+        "date": [
+          32,
+          53,
+          260,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          806,
+          89
+        ],
+        "en": [
+          358,
+          120,
+          755,
+          158
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1379,
+      "last": 1446,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 1336,
+      "height": 190,
+      "label": "2015.03.24 / 중앙 코어 100층 도달 / The concrete core reaches the 100th floor",
+      "file": "plate-1379.png",
+      "sha256": "6520d9dc4152c5f79d9027244369077bf1f52de304efa23138c921a5bf06f602",
+      "regions": {
+        "date": [
+          32,
+          53,
+          253,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          899,
+          89
+        ],
+        "en": [
+          358,
+          120,
+          1303,
+          158
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1478,
+      "last": 1556,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 808,
+      "height": 200,
+      "label": "107층 작업 발판 / On the 107th-floor work platform",
+      "file": "plate-1478.png",
+      "sha256": "03d562d65625193d0f14df1e935ace71c260fc881f38d33fb72e8c436ca4b0a7",
+      "regions": {
+        "ko": [
+          32,
+          32,
+          437,
+          89
+        ],
+        "en": [
+          32,
+          120,
+          775,
+          167
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1629,
+      "last": 1706,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 694,
+      "height": 190,
+      "label": "강관 안쪽의 용접부 / The weld inside a steel tube",
+      "file": "plate-1629.png",
+      "sha256": "8b5fa5ea48d61675a269b0a433c7769344e5ba650b7411bb31dac484c18a8b76",
+      "regions": {
+        "ko": [
+          32,
+          32,
+          506,
+          89
+        ],
+        "en": [
+          32,
+          120,
+          661,
+          157
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 1940,
+      "last": 1991,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 942,
+      "height": 190,
+      "label": "2016.03.16 / 마지막 철골, 555m / Final steelwork at 555 m",
+      "file": "plate-1940.png",
+      "sha256": "8f53e3ea9ed47550dda9a63d9e756888700f3805bf9bf68c9301724f6b729e34",
+      "regions": {
+        "date": [
+          32,
+          53,
+          248,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          830,
+          90
+        ],
+        "en": [
+          358,
+          120,
+          909,
+          157
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 2103,
+      "last": 2180,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 158,
+      "y": 1784,
+      "width": 888,
+      "height": 200,
+      "label": "유리 외장 패널의 안쪽 / A glass façade panel from the inside",
+      "file": "plate-2103.png",
+      "sha256": "5cada449409ade7627ad50a900916fec1df5fddad41014fde6f58fbdcd8a9d24",
+      "regions": {
+        "ko": [
+          34,
+          32,
+          580,
+          89
+        ],
+        "en": [
+          33,
+          120,
+          855,
+          168
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 2253,
+      "last": 2314,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 1064,
+      "height": 198,
+      "label": "2016.12 / 롯데월드타워 완공 / Lotte World Tower completed",
+      "file": "plate-2253.png",
+      "sha256": "1872b933ccfbce6912787ec961f78c0fe4a947779373cf2a26a6e8a51357eb2d",
+      "regions": {
+        "date": [
+          32,
+          53,
+          182,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          815,
+          89
+        ],
+        "en": [
+          358,
+          120,
+          1032,
+          166
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 2357,
+      "last": 2420,
+      "fade_in": 7,
+      "fade_out": 7,
+      "x": 160,
+      "y": 1784,
+      "width": 1244,
+      "height": 200,
+      "label": "2017.04.02 / 석촌호수, 개장 전야 / Seokchon Lake on the eve of opening",
+      "file": "plate-2357.png",
+      "sha256": "1e4e72a01659686cc1904c96df592ae4c783037f362a91eadfd0b6c47625ec75",
+      "regions": {
+        "date": [
+          32,
+          53,
+          257,
+          87
+        ],
+        "ko": [
+          358,
+          32,
+          848,
+          90
+        ],
+        "en": [
+          358,
+          120,
+          1211,
+          167
+        ]
+      },
+      "role": "caption"
+    },
+    {
+      "first": 2606,
+      "last": 2696,
+      "fade_in": 12,
+      "fade_out": 0,
+      "x": 160,
+      "y": 1538,
+      "width": 1018,
+      "height": 464,
+      "label": "서울, 555미터 / Seoul, 555 Metres / 2017.04.03 / 롯데월드타워 정식 개장 / Lotte World Tower officially opens",
+      "file": "plate-2606.png",
+      "sha256": "6d13f31aa22f9c8c7f85683d66c97c786f7fd969ef842ac8d9112597aa125e15",
+      "regions": {
+        "title_ko": [
+          32,
+          32,
+          777,
+          144
+        ],
+        "title_en": [
+          32,
+          164,
+          688,
+          239
+        ],
+        "date": [
+          32,
+          331,
+          250,
+          364
+        ],
+        "opening_ko": [
+          298,
+          318,
+          776,
+          364
+        ],
+        "opening_en": [
+          298,
+          390,
+          986,
+          431
+        ]
+      },
+      "role": "closing"
+    }
+  ]
+}

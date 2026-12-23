@@ -1,0 +1,845 @@
+{
+  "edition": "opus-5.6",
+  "title": "한 층씩",
+  "title_en": "Floor by Floor",
+  "subtitle": "롯데월드타워 2010 – 2017",
+  "fps": 24,
+  "picture_frames": 2472,
+  "tail_seconds": 3,
+  "reused_production_assets": [],
+  "reference_notes": [
+    "docs/ko/brief.md",
+    "research/"
+  ],
+  "models": "lwt/, shots/",
+  "audio": "score.py",
+  "sequence": "cut.py",
+  "captions": "cut.py의 CAPTIONS. 한글 + (영어), 날짜와 층수와 공사 사실만 적는다. 근거는 README.md",
+  "stage": "stage.py",
+  "blender_mcp": {
+    "engine": "Cycles/OptiX, Blender 5.2.4 LTS",
+    "script": "stage.py",
+    "script_args": {
+      "res": [
+        3840,
+        2160
+      ],
+      "spp": 160,
+      "thr": 0.015,
+      "mode": "anim"
+    },
+    "plan": "python cut.py plan 48",
+    "pieces": 62,
+    "gpus": {
+      "A10G": 46,
+      "L40S": 7,
+      "L4": 9
+    },
+    "worker_hours": 43.1,
+    "median_seconds_per_4k_frame": 37.2,
+    "revisions": [
+      {
+        "code_zip_sha256": "7a2696db2663a5f30a44ca94ddab1795007dac51c28dc12cb9db8f99549a0d8e",
+        "stage_sha256": "e93e05dff235fdbafa7eab52cf4c9d6dea25fae1aeb6965a6f148584761fa7ff",
+        "pieces": 53,
+        "note": "첫 렌더"
+      },
+      {
+        "code_zip_sha256": "bcc9f2be585218330a7e528294c8772603a973a80b0066c3fb88a9537a98f068",
+        "stage_sha256": "e93e05dff235fdbafa7eab52cf4c9d6dea25fae1aeb6965a6f148584761fa7ff",
+        "pieces": 2,
+        "note": "s14의 1-45프레임과 s05의 81-120프레임. 창과 가로등이 켜지는 순간 Cycles가 빛의 표본 방식을 바꾸도록 lwt/looks.py의 lamps()를 고쳐 다시 찍었다"
+      },
+      {
+        "code_zip_sha256": "bcc9f2be585218330a7e528294c8772603a973a80b0066c3fb88a9537a98f068",
+        "stage_sha256": "8fda306d48b2164c921acb267f4c490809ae3ea22318e75e93a14db233c704f5",
+        "pieces": 7,
+        "note": "s04와 s11. 렌더한 그림을 영상으로 묶을 때 메모리를 덜 쓰도록 stage.py의 encode()를 고쳤다. 화면은 같다"
+      }
+    ],
+    "shots": [
+      {
+        "key": "s01",
+        "file": "shots/s01_sky.py",
+        "start": 0,
+        "frames": 120,
+        "pieces": [
+          {
+            "range": [
+              1,
+              60
+            ],
+            "job": "647f437b49f143aa",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 2470
+          },
+          {
+            "range": [
+              61,
+              120
+            ],
+            "job": "647f437b49f143aa",
+            "index": 1,
+            "gpu": "A10G",
+            "seconds": 2217
+          }
+        ]
+      },
+      {
+        "key": "s02",
+        "file": "shots/s02_mat.py",
+        "start": 5,
+        "frames": 192,
+        "pieces": [
+          {
+            "range": [
+              1,
+              32
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 4699
+          },
+          {
+            "range": [
+              33,
+              64
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 1,
+            "gpu": "L40S",
+            "seconds": 1774
+          },
+          {
+            "range": [
+              65,
+              96
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 2,
+            "gpu": "L4",
+            "seconds": 4422
+          },
+          {
+            "range": [
+              97,
+              128
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 3,
+            "gpu": "A10G",
+            "seconds": 4076
+          },
+          {
+            "range": [
+              129,
+              160
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 4,
+            "gpu": "A10G",
+            "seconds": 4055
+          },
+          {
+            "range": [
+              161,
+              192
+            ],
+            "job": "3a706a78316a44cb",
+            "index": 5,
+            "gpu": "A10G",
+            "seconds": 4031
+          }
+        ]
+      },
+      {
+        "key": "s03",
+        "file": "shots/s03_ground.py",
+        "start": 13,
+        "frames": 144,
+        "pieces": [
+          {
+            "range": [
+              1,
+              48
+            ],
+            "job": "bc8f12876eca4ae8",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 2114
+          },
+          {
+            "range": [
+              49,
+              96
+            ],
+            "job": "bc8f12876eca4ae8",
+            "index": 1,
+            "gpu": "A10G",
+            "seconds": 1963
+          },
+          {
+            "range": [
+              97,
+              144
+            ],
+            "job": "bc8f12876eca4ae8",
+            "index": 2,
+            "gpu": "A10G",
+            "seconds": 1810
+          }
+        ]
+      },
+      {
+        "key": "s04",
+        "file": "shots/s04_pour.py",
+        "start": 19,
+        "frames": 144,
+        "pieces": [
+          {
+            "range": [
+              1,
+              48
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 0,
+            "gpu": "L40S",
+            "seconds": 1181
+          },
+          {
+            "range": [
+              49,
+              96
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 1,
+            "gpu": "L40S",
+            "seconds": 1182
+          },
+          {
+            "range": [
+              97,
+              144
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 2,
+            "gpu": "A10G",
+            "seconds": 2011
+          }
+        ]
+      },
+      {
+        "key": "s05",
+        "file": "shots/s05_crown.py",
+        "start": 25,
+        "frames": 240,
+        "pieces": [
+          {
+            "range": [
+              1,
+              40
+            ],
+            "job": "8f0fde53a9de4f5c",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 3078
+          },
+          {
+            "range": [
+              41,
+              80
+            ],
+            "job": "8f0fde53a9de4f5c",
+            "index": 1,
+            "gpu": "A10G",
+            "seconds": 3122
+          },
+          {
+            "range": [
+              81,
+              120
+            ],
+            "job": "6b16e78959d4434f",
+            "index": 1,
+            "gpu": "A10G",
+            "seconds": 3226
+          },
+          {
+            "range": [
+              121,
+              160
+            ],
+            "job": "8f0fde53a9de4f5c",
+            "index": 3,
+            "gpu": "A10G",
+            "seconds": 3157
+          },
+          {
+            "range": [
+              161,
+              200
+            ],
+            "job": "8f0fde53a9de4f5c",
+            "index": 4,
+            "gpu": "A10G",
+            "seconds": 3712
+          },
+          {
+            "range": [
+              201,
+              240
+            ],
+            "job": "8f0fde53a9de4f5c",
+            "index": 5,
+            "gpu": "L4",
+            "seconds": 3012
+          }
+        ]
+      },
+      {
+        "key": "s06",
+        "file": "shots/s06_beam.py",
+        "start": 35,
+        "frames": 168,
+        "pieces": [
+          {
+            "range": [
+              1,
+              42
+            ],
+            "job": "647f437b49f143aa",
+            "index": 2,
+            "gpu": "L4",
+            "seconds": 1495
+          },
+          {
+            "range": [
+              43,
+              84
+            ],
+            "job": "647f437b49f143aa",
+            "index": 3,
+            "gpu": "L4",
+            "seconds": 1492
+          },
+          {
+            "range": [
+              85,
+              126
+            ],
+            "job": "647f437b49f143aa",
+            "index": 4,
+            "gpu": "A10G",
+            "seconds": 1639
+          },
+          {
+            "range": [
+              127,
+              168
+            ],
+            "job": "647f437b49f143aa",
+            "index": 5,
+            "gpu": "A10G",
+            "seconds": 1649
+          }
+        ]
+      },
+      {
+        "key": "s07",
+        "file": "shots/s07_bolt.py",
+        "start": 42,
+        "frames": 144,
+        "pieces": [
+          {
+            "range": [
+              1,
+              36
+            ],
+            "job": "aae15d68ce6248d1",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 3164
+          },
+          {
+            "range": [
+              37,
+              72
+            ],
+            "job": "aae15d68ce6248d1",
+            "index": 1,
+            "gpu": "L4",
+            "seconds": 3568
+          },
+          {
+            "range": [
+              73,
+              108
+            ],
+            "job": "aae15d68ce6248d1",
+            "index": 2,
+            "gpu": "A10G",
+            "seconds": 3223
+          },
+          {
+            "range": [
+              109,
+              144
+            ],
+            "job": "aae15d68ce6248d1",
+            "index": 3,
+            "gpu": "A10G",
+            "seconds": 3233
+          }
+        ]
+      },
+      {
+        "key": "s08",
+        "file": "shots/s08_rest.py",
+        "start": 48,
+        "frames": 168,
+        "pieces": [
+          {
+            "range": [
+              1,
+              42
+            ],
+            "job": "647f437b49f143aa",
+            "index": 6,
+            "gpu": "L4",
+            "seconds": 1258
+          },
+          {
+            "range": [
+              43,
+              84
+            ],
+            "job": "647f437b49f143aa",
+            "index": 7,
+            "gpu": "A10G",
+            "seconds": 1368
+          },
+          {
+            "range": [
+              85,
+              126
+            ],
+            "job": "647f437b49f143aa",
+            "index": 8,
+            "gpu": "A10G",
+            "seconds": 1366
+          },
+          {
+            "range": [
+              127,
+              168
+            ],
+            "job": "647f437b49f143aa",
+            "index": 9,
+            "gpu": "A10G",
+            "seconds": 1366
+          }
+        ]
+      },
+      {
+        "key": "s09",
+        "file": "shots/s09_aframe.py",
+        "start": 55,
+        "frames": 168,
+        "pieces": [
+          {
+            "range": [
+              1,
+              42
+            ],
+            "job": "647f437b49f143aa",
+            "index": 10,
+            "gpu": "A10G",
+            "seconds": 1858
+          },
+          {
+            "range": [
+              43,
+              84
+            ],
+            "job": "647f437b49f143aa",
+            "index": 11,
+            "gpu": "A10G",
+            "seconds": 1868
+          },
+          {
+            "range": [
+              85,
+              126
+            ],
+            "job": "647f437b49f143aa",
+            "index": 12,
+            "gpu": "A10G",
+            "seconds": 1880
+          },
+          {
+            "range": [
+              127,
+              168
+            ],
+            "job": "647f437b49f143aa",
+            "index": 13,
+            "gpu": "L4",
+            "seconds": 1773
+          }
+        ]
+      },
+      {
+        "key": "s10",
+        "file": "shots/s10_sky.py",
+        "start": 62,
+        "frames": 168,
+        "pieces": [
+          {
+            "range": [
+              1,
+              42
+            ],
+            "job": "e2758fdbc2a04eb6",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 1690
+          },
+          {
+            "range": [
+              43,
+              84
+            ],
+            "job": "e2758fdbc2a04eb6",
+            "index": 1,
+            "gpu": "L4",
+            "seconds": 1949
+          },
+          {
+            "range": [
+              85,
+              126
+            ],
+            "job": "e2758fdbc2a04eb6",
+            "index": 2,
+            "gpu": "L40S",
+            "seconds": 1089
+          },
+          {
+            "range": [
+              127,
+              168
+            ],
+            "job": "e2758fdbc2a04eb6",
+            "index": 3,
+            "gpu": "A10G",
+            "seconds": 1461
+          }
+        ]
+      },
+      {
+        "key": "s11",
+        "file": "shots/s11_top.py",
+        "start": 69,
+        "frames": 144,
+        "pieces": [
+          {
+            "range": [
+              1,
+              36
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 3,
+            "gpu": "A10G",
+            "seconds": 2914
+          },
+          {
+            "range": [
+              37,
+              72
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 4,
+            "gpu": "A10G",
+            "seconds": 2960
+          },
+          {
+            "range": [
+              73,
+              108
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 5,
+            "gpu": "L40S",
+            "seconds": 1490
+          },
+          {
+            "range": [
+              109,
+              144
+            ],
+            "job": "c11ff8ae6e854974",
+            "index": 6,
+            "gpu": "L40S",
+            "seconds": 1469
+          }
+        ]
+      },
+      {
+        "key": "s12",
+        "file": "shots/s12_glass.py",
+        "start": 75,
+        "frames": 192,
+        "pieces": [
+          {
+            "range": [
+              1,
+              24
+            ],
+            "job": "647f437b49f143aa",
+            "index": 14,
+            "gpu": "A10G",
+            "seconds": 3807
+          },
+          {
+            "range": [
+              25,
+              48
+            ],
+            "job": "647f437b49f143aa",
+            "index": 15,
+            "gpu": "A10G",
+            "seconds": 3832
+          },
+          {
+            "range": [
+              49,
+              72
+            ],
+            "job": "647f437b49f143aa",
+            "index": 16,
+            "gpu": "A10G",
+            "seconds": 3924
+          },
+          {
+            "range": [
+              73,
+              96
+            ],
+            "job": "647f437b49f143aa",
+            "index": 17,
+            "gpu": "A10G",
+            "seconds": 4020
+          },
+          {
+            "range": [
+              97,
+              120
+            ],
+            "job": "647f437b49f143aa",
+            "index": 18,
+            "gpu": "A10G",
+            "seconds": 4089
+          },
+          {
+            "range": [
+              121,
+              144
+            ],
+            "job": "647f437b49f143aa",
+            "index": 19,
+            "gpu": "A10G",
+            "seconds": 4168
+          },
+          {
+            "range": [
+              145,
+              168
+            ],
+            "job": "647f437b49f143aa",
+            "index": 20,
+            "gpu": "A10G",
+            "seconds": 4216
+          },
+          {
+            "range": [
+              169,
+              192
+            ],
+            "job": "647f437b49f143aa",
+            "index": 21,
+            "gpu": "A10G",
+            "seconds": 4194
+          }
+        ]
+      },
+      {
+        "key": "s13",
+        "file": "shots/s10_seam.py",
+        "start": 83,
+        "frames": 120,
+        "pieces": [
+          {
+            "range": [
+              1,
+              60
+            ],
+            "job": "647f437b49f143aa",
+            "index": 22,
+            "gpu": "A10G",
+            "seconds": 2050
+          },
+          {
+            "range": [
+              61,
+              120
+            ],
+            "job": "647f437b49f143aa",
+            "index": 23,
+            "gpu": "A10G",
+            "seconds": 1733
+          }
+        ]
+      },
+      {
+        "key": "s14",
+        "file": "shots/s14_light.py",
+        "start": 88,
+        "frames": 360,
+        "pieces": [
+          {
+            "range": [
+              1,
+              45
+            ],
+            "job": "6b16e78959d4434f",
+            "index": 0,
+            "gpu": "A10G",
+            "seconds": 1870
+          },
+          {
+            "range": [
+              46,
+              90
+            ],
+            "job": "647f437b49f143aa",
+            "index": 25,
+            "gpu": "A10G",
+            "seconds": 1962
+          },
+          {
+            "range": [
+              91,
+              135
+            ],
+            "job": "647f437b49f143aa",
+            "index": 26,
+            "gpu": "A10G",
+            "seconds": 1706
+          },
+          {
+            "range": [
+              136,
+              180
+            ],
+            "job": "647f437b49f143aa",
+            "index": 27,
+            "gpu": "A10G",
+            "seconds": 1519
+          },
+          {
+            "range": [
+              181,
+              225
+            ],
+            "job": "647f437b49f143aa",
+            "index": 28,
+            "gpu": "A10G",
+            "seconds": 1614
+          },
+          {
+            "range": [
+              226,
+              270
+            ],
+            "job": "647f437b49f143aa",
+            "index": 29,
+            "gpu": "L40S",
+            "seconds": 1192
+          },
+          {
+            "range": [
+              271,
+              315
+            ],
+            "job": "647f437b49f143aa",
+            "index": 30,
+            "gpu": "A10G",
+            "seconds": 2282
+          },
+          {
+            "range": [
+              316,
+              360
+            ],
+            "job": "647f437b49f143aa",
+            "index": 31,
+            "gpu": "L4",
+            "seconds": 2360
+          }
+        ]
+      }
+    ]
+  },
+  "outputs": {
+    "4K": "film/한 층씩 - 4K.mp4",
+    "1080p": "film/한 층씩 - 1080p.mp4",
+    "4K_without_captions": "film/한 층씩 - 4K (자막 없음).mp4",
+    "contact": "film/contact.jpg",
+    "audio": "film/한 층씩.wav"
+  },
+  "verification": {
+    "4K": {
+      "video": "hevc 3840x2160 yuv420p10le bt709",
+      "fps": "24/1",
+      "frames": 2544,
+      "seconds": 106.0,
+      "mbps": 35.8,
+      "megabytes": 475.0,
+      "audio": "aac 48000 Hz 2ch",
+      "sha256": "dc3d9333c91fc7aa364cc6f4cf33aee7d36baa592f75dc13a844bb2133236167"
+    },
+    "1080p": {
+      "video": "h264 1920x1080 yuv420p bt709",
+      "fps": "24/1",
+      "frames": 2544,
+      "seconds": 106.0,
+      "mbps": 10.9,
+      "megabytes": 144.2,
+      "audio": "aac 48000 Hz 2ch",
+      "sha256": "e2918773f21021d150131dce790601da6fdf1dfd5aafa0e35410545284f4de72"
+    },
+    "4K_without_captions": {
+      "video": "hevc 3840x2160 yuv420p10le bt709",
+      "fps": "24/1",
+      "frames": 2544,
+      "seconds": 106.0,
+      "mbps": 36.9,
+      "megabytes": 488.4,
+      "audio": "aac 48000 Hz 2ch",
+      "sha256": "24bb51f6067fa180fc690bed1b16487bfa0375c333014496d732a87dc2a6f32b"
+    },
+    "captions": "컷 14개를 자막 없는 4K와 프레임마다 견줌. 어긋남 0프레임, 자막 자리 밖의 차이는 평균 0.8단계 이하(8비트). 자막은 정한 때에만 떠 있다",
+    "picture_vs_pieces": "자막 없는 4K에서 쟀다. 컷 14개를 원본 조각과 프레임마다 견줌. 어긋남 0프레임, 차이의 중앙값 0.74-0.96단계(8비트, 필름 알갱이 포함)",
+    "seams": "조각 이음매 48곳의 밝기 차이 중앙값 0.07단계. 가장 큰 1.25단계(s07의 37번 프레임)는 용접 불빛",
+    "frozen_or_missing_frames": 0,
+    "4k_vs_1080p_rms": 1.1,
+    "loudness": "-15.0 LUFS, 폭 7.0 LU, 참봉우리 -0.9 dBTP",
+    "audio_offset_ms": 0.0,
+    "sound_to_picture": "용접 불빛과 소리의 상관은 어긋남 0프레임에서 가장 크다. 마지막 유리가 앉는 소리는 01:21.0",
+    "clearance": "사람과 부재가 겹치는지 재는 검사를 가까운 컷 여덟 개(s02, s04, s06, s07, s08, s09, s11, s12)에서 통과",
+    "outline_vs_photo": "2016년 현장 사진의 윤곽과 중앙값 0.8화소, 90%가 1.3화소 안",
+    "audio_in_both_4k": "두 4K의 소리는 비트 단위로 같다"
+  }
+}

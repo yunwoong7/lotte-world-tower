@@ -1,0 +1,435 @@
+{
+  "file": "Seoul 555.blend",
+  "sha256": "1bccfff40174e6a3dc3252138c526e7cfcabe74f6a23e1f9eec534e7229f59b4",
+  "blender": "5.2.2 LTS",
+  "manifest_sha256": "0d2ee749fd34b5234ebc235e57f3b3adf879cabca35a2f835545e535bce80223",
+  "packed_title_pngs": {
+    "plate-0016.png": "b89dc68c25902bd4473652529c63757dc81d6b5f1da93f5d4070ce8d43ffd1d4",
+    "plate-0287.png": "9bb57dae2cdefb679457f50b00f8bf6e72151d8344eccd67163ebbe8b766a8c5",
+    "plate-0797.png": "339865d54e36d0313273e9571c8ec73f2eadb1febfd46050c24edfa7ea56198b",
+    "plate-1187.png": "593ae501b3222a655998b9430671dfa1376afe25d175d8e2752c4f3c0da12366",
+    "plate-1286.png": "03d562d65625193d0f14df1e935ace71c260fc881f38d33fb72e8c436ca4b0a7",
+    "plate-1437.png": "8b5fa5ea48d61675a269b0a433c7769344e5ba650b7411bb31dac484c18a8b76",
+    "plate-1748.png": "8f53e3ea9ed47550dda9a63d9e756888700f3805bf9bf68c9301724f6b729e34",
+    "plate-1911.png": "5cada449409ade7627ad50a900916fec1df5fddad41014fde6f58fbdcd8a9d24",
+    "plate-2061.png": "1872b933ccfbce6912787ec961f78c0fe4a947779373cf2a26a6e8a51357eb2d",
+    "plate-2165.png": "1e4e72a01659686cc1904c96df592ae4c783037f362a91eadfd0b6c47625ec75",
+    "plate-2337.png": "8cd66e4b8f0c7282fa46f78d85026c9cbf89e218d2cc6f3a03f972cc102cf2a3",
+    "plate-2414.png": "6d13f31aa22f9c8c7f85683d66c97c786f7fd969ef842ac8d9112597aa125e15"
+  },
+  "artwork_midtones": {
+    "16": {
+      "frame": 24,
+      "samples": 20242,
+      "within_5_rgb": 1.0
+    },
+    "287": {
+      "frame": 295,
+      "samples": 13749,
+      "within_5_rgb": 1.0
+    },
+    "797": {
+      "frame": 805,
+      "samples": 13304,
+      "within_5_rgb": 1.0
+    },
+    "1187": {
+      "frame": 1195,
+      "samples": 11269,
+      "within_5_rgb": 1.0
+    },
+    "1286": {
+      "frame": 1294,
+      "samples": 11256,
+      "within_5_rgb": 1.0
+    },
+    "1437": {
+      "frame": 1445,
+      "samples": 11572,
+      "within_5_rgb": 1.0
+    },
+    "1748": {
+      "frame": 1756,
+      "samples": 11711,
+      "within_5_rgb": 1.0
+    },
+    "1911": {
+      "frame": 1919,
+      "samples": 14098,
+      "within_5_rgb": 1.0
+    },
+    "2061": {
+      "frame": 2069,
+      "samples": 13171,
+      "within_5_rgb": 1.0
+    },
+    "2165": {
+      "frame": 2173,
+      "samples": 14477,
+      "within_5_rgb": 1.0
+    },
+    "2337": {
+      "frame": 2350,
+      "samples": 33151,
+      "within_5_rgb": 1.0
+    },
+    "2414": {
+      "frame": 2427,
+      "samples": 29215,
+      "within_5_rgb": 1.0
+    }
+  },
+  "chapters": {
+    "잠실 굴착": "Excavation in Jamsil",
+    "기초 철근 결속": "Tying the foundation rebar",
+    "매트 기초 타설": "Pouring the mat foundation",
+    "코어와 35층 철골보": "The core and the 35th-floor girder",
+    "35층 거치 접합": "Bolting the seated girder on the 35th floor",
+    "바닥판과 100층": "The floor slab and the 100th floor",
+    "107층 작업과 상부 부재 안착": "Work on the 107th floor and setting the upper steel",
+    "열린 강관과 상부 접합부": "An open steel tube and its upper connection",
+    "절단면에서 크라운으로": "From the cut end to the crown",
+    "철골 최고점과 외장 인양": "Topping out and lifting the façade panels",
+    "유리 유닛의 안쪽": "The interior face of a glass panel",
+    "준공과 개장 전야": "Completion and the eve of opening",
+    "서호의 잔광": "Afterglow on the West Lake"
+  },
+  "edit_markers": [
+    [
+      1,
+      "잠실 굴착 | Excavation in Jamsil"
+    ],
+    [
+      103,
+      "기초 철근 결속 | Tying the foundation rebar"
+    ],
+    [
+      271,
+      "매트 기초 타설 | Pouring the mat foundation"
+    ],
+    [
+      369,
+      "코어와 35층 철골보 | The core and the 35th-floor girder"
+    ],
+    [
+      453,
+      "상승 장치 | Climbing shoe"
+    ],
+    [
+      621,
+      "코어와 메가기둥 | Core to mega-column"
+    ],
+    [
+      532,
+      "코어 안쪽 | Inside the core"
+    ],
+    [
+      599,
+      "발판 안착 | Formwork landing"
+    ],
+    [
+      789,
+      "35층 거치 접합 | Bolting the seated girder"
+    ],
+    [
+      825,
+      "볼트와 소켓 | Bolt and socket"
+    ],
+    [
+      1125,
+      "작업층 | The working floor"
+    ],
+    [
+      1185,
+      "호수에서 본 100층 | 100 floors from the lake"
+    ],
+    [
+      933,
+      "바닥판과 100층 | The floor slab and the 100th floor"
+    ],
+    [
+      1003,
+      "슬래브 타설 | Pouring the slab"
+    ],
+    [
+      1371,
+      "상부 철골 접합 | Upper steel connection"
+    ],
+    [
+      1281,
+      "107층 작업과 상부 부재 안착 | 107F and upper steel"
+    ],
+    [
+      1429,
+      "열린 강관과 상부 접합부 | Open tube connection"
+    ],
+    [
+      1573,
+      "절단면에서 크라운으로 | From the cut end to the crown"
+    ],
+    [
+      1741,
+      "철골 최고점과 외장 인양 | Topping out and cladding"
+    ],
+    [
+      1803,
+      "외장 인양 | Hoisting the façade"
+    ],
+    [
+      1903,
+      "유리 유닛의 안쪽 | The interior face of a glass panel"
+    ],
+    [
+      2047,
+      "준공과 개장 전야 | Completion and the eve of opening"
+    ],
+    [
+      2157,
+      "동쪽 외벽의 빛 | Light on the east face"
+    ],
+    [
+      2265,
+      "금빛 불꽃 | Gold fireworks"
+    ],
+    [
+      2409,
+      "서호의 잔광 | Afterglow on the West Lake"
+    ]
+  ],
+  "native_and_sound": {
+    "scene": "서울, 555미터 | Lotte World Tower",
+    "scenes": 2,
+    "objects": 4501,
+    "mesh_faces": 2791825,
+    "camera_markers": [
+      [
+        1,
+        "01 · The excavation",
+        "01 · The excavation | on location"
+      ],
+      [
+        103,
+        "02 · The mat",
+        "02 · Under the delivery hose | on location"
+      ],
+      [
+        201,
+        "03 · Above ground",
+        "Service road, rising core"
+      ],
+      [
+        306,
+        "04 · The climbing core",
+        "04 · The climbing core"
+      ],
+      [
+        379,
+        "05 · One hundred floors",
+        "Hundred floors across the lake"
+      ],
+      [
+        571,
+        "07 · The connection",
+        "07 · The connection"
+      ],
+      [
+        629,
+        "08 · Topping out",
+        "08 · Topping out"
+      ],
+      [
+        691,
+        "09 · Closing the skin",
+        "09 · Closing the skin | unit and recessed sill"
+      ],
+      [
+        791,
+        "10 · Blue hour",
+        "10 · Blue hour | pedestrian level at Seokchon Lake"
+      ],
+      [
+        481,
+        "06 · 볼트를 조이는 철골공",
+        "06 · 볼트를 조이는 철골공"
+      ],
+      [
+        1153,
+        "13 · At the rebar saddle",
+        "13 · At the rebar saddle"
+      ],
+      [
+        1321,
+        "14 · From cut steel to the lantern",
+        "14 · From cut steel to the lantern"
+      ],
+      [
+        901,
+        "11 · Rising light on the east elevation",
+        "11 · Rising light on the east elevation"
+      ],
+      [
+        1009,
+        "12 · Downwind of the gold crown",
+        "12 · Downwind of the gold crown"
+      ],
+      [
+        1489,
+        "15 · The lights from the south bank",
+        "15 · The lights from the south bank"
+      ],
+      [
+        1585,
+        "Growth 01 · 코어가 바닥보다 앞서다",
+        "Growth 01 · 코어가 바닥보다 앞서다"
+      ],
+      [
+        2197,
+        "Growth 06 · 반복된 작업층과 백 번째 바닥",
+        "Growth 06 · 반복된 작업층과 백 번째 바닥"
+      ],
+      [
+        2257,
+        "Growth 07 · 석촌호수에서 본 100층",
+        "Growth 07 · 석촌호수에서 본 100층"
+      ],
+      [
+        1669,
+        "17 · The climbing shoe and the next lift",
+        "17 · The climbing shoe and the next lift"
+      ],
+      [
+        1837,
+        "Growth 03 · From the core to the mega-column",
+        "Growth 03 · From the core to the mega-column"
+      ],
+      [
+        2005,
+        "Growth 04 · 보 위의 데크와 전단 스터드",
+        "Growth 04 · 보 위의 데크와 전단 스터드"
+      ],
+      [
+        2075,
+        "Growth 05 · 철근을 덮는 슬래브 콘크리트",
+        "Growth 05 · 철근을 덮는 슬래브 콘크리트"
+      ],
+      [
+        1748,
+        "17B · Core rise inside the clear shaft",
+        "17B · Core rise inside the clear shaft"
+      ],
+      [
+        1815,
+        "17 · Core rise, clear of landing",
+        "17 · The climbing shoe and the next lift"
+      ],
+      [
+        2353,
+        "Edition 01a · 35층 보의 받침 발판",
+        "Edition 01a · 35층 보의 받침 발판"
+      ],
+      [
+        2389,
+        "Edition 01b · 볼트와 소켓의 맞물림",
+        "Edition 01b · 볼트와 소켓의 맞물림"
+      ],
+      [
+        2497,
+        "Crown · 열린 강관의 접합 턱을 따라서",
+        "Crown · 열린 강관의 접합 턱을 따라서"
+      ],
+      [
+        2641,
+        "Glass 02 · 유리 안쪽에서 잠실로",
+        "Glass 02 · 유리 안쪽에서 잠실로"
+      ]
+    ],
+    "picture_ranges": [
+      [
+        1,
+        102,
+        1,
+        102
+      ],
+      [
+        103,
+        270,
+        1153,
+        1320
+      ],
+      [
+        271,
+        368,
+        103,
+        200
+      ],
+      [
+        369,
+        788,
+        1585,
+        2004
+      ],
+      [
+        789,
+        932,
+        2353,
+        2496
+      ],
+      [
+        933,
+        1280,
+        2005,
+        2352
+      ],
+      [
+        1281,
+        1428,
+        481,
+        628
+      ],
+      [
+        1429,
+        1572,
+        2497,
+        2640
+      ],
+      [
+        1573,
+        1740,
+        1321,
+        1488
+      ],
+      [
+        1741,
+        1902,
+        629,
+        790
+      ],
+      [
+        1903,
+        2046,
+        2641,
+        2784
+      ],
+      [
+        2047,
+        2408,
+        791,
+        1152
+      ],
+      [
+        2409,
+        2504,
+        1489,
+        1584
+      ]
+    ],
+    "sound_frames": 2504,
+    "sound_sha256": "3b9a9a48056094ac7390e36341dd683fea6b373adcf66cd398718f49c7165ad2"
+  },
+  "fade_to_black": [
+    2468,
+    2504
+  ],
+  "programme_frames": 2504,
+  "fps": 24
+}

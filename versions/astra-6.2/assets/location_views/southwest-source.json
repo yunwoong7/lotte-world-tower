@@ -1,0 +1,145 @@
+{
+  "file": "southwest.jpg",
+  "title": "File:Southward view from Lotte World Tower.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Southward_view_from_Lotte_World_Tower.jpg",
+  "page_id": 88876751,
+  "download_original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Southward_view_from_Lotte_World_Tower.jpg",
+  "artist": "Tristan Surtel",
+  "date": "2019-07-30 12:02:17",
+  "date_precision": "EXIF local time exactly as recorded; time zone not embedded as an offset.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "Southward view from Lotte World Tower — Tristan Surtel, 2019-07-30, CC BY-SA 4.0, Wikimedia Commons.",
+  "width": 5793,
+  "height": 3852,
+  "sha256": "0cc6abe8dcc376aa95c4d747a811db154b732bdb2c8dc0875a7a4850f321f096",
+  "file_edit": "Unmodified complete original JPEG; retain the original for re-registration. No historical claim for buildings as seen in 2015–17.",
+  "crop_px_left_top_right_bottom": [
+    0,
+    0,
+    5793,
+    3852
+  ],
+  "permissions_record": "License and original display page provided by the photographer through Wikimedia Commons. Distinguish derived reprojected or color-graded imagery in the final attribution.",
+  "exif": {
+    "make": "Nikon",
+    "model": "NIKON D3200",
+    "focal_length_mm": 20,
+    "focal_length_35mm_equivalent_mm": 30,
+    "aperture_f": 8.0,
+    "shutter_s": "1/640",
+    "latitude": 37.512335635,
+    "longitude": 127.10261049333333,
+    "heading_embedded": false
+  },
+  "projection_estimate": {
+    "projection": "rectilinear",
+    "approximate_focal_length_pixels": 5183.5,
+    "hfov_deg": 58.39,
+    "vfov_deg": 40.77,
+    "image_center_px": [
+      2896.5,
+      1926.0
+    ],
+    "bearing_deg_true": 204.57,
+    "pitch_deg_up": -29.65,
+    "roll_deg": 7.56,
+    "roll_definition": "The image-right basis tilts upward by +roll relative to horizontal right, using forward ENU = (sin(yaw)cos(pitch),cos(yaw)cos(pitch),sin(pitch)); up=cross(horizontal_right,forward). No EXIF heading or attitude. These are initial register estimates.",
+    "right_enu": [
+      -0.9286112641371569,
+      0.35299856946603275,
+      0.11433778934598164
+    ],
+    "up_enu": [
+      -0.08425901968150246,
+      -0.5007015964814127,
+      0.8615093318608202
+    ],
+    "forward_enu": [
+      -0.3613606753921957,
+      -0.790373279682391,
+      -0.4947004558762778
+    ],
+    "estimate_uncertainty_deg": {
+      "bearing": 3,
+      "pitch": 3,
+      "roll": 4
+    },
+    "corners_bearing_elevation_deg": {
+      "upper_left": [
+        173.86,
+        -11.42
+      ],
+      "upper_right": [
+        229.48,
+        -5.27
+      ],
+      "lower_left": [
+        166.74,
+        -46.86
+      ],
+      "lower_right": [
+        244.38,
+        -38.57
+      ],
+      "center": [
+        204.57,
+        -29.65
+      ]
+    },
+    "bearing_coverage_at_center_row_deg": [
+      170.94,
+      236.03
+    ],
+    "elevation_coverage_by_bearing_deg": {
+      "204": [
+        -50.2,
+        -9.2
+      ],
+      "206": [
+        -50.0,
+        -8.9
+      ],
+      "210": [
+        -49.6,
+        -8.4
+      ],
+      "215": [
+        -48.8,
+        -7.7
+      ],
+      "220": [
+        -47.8,
+        -6.9
+      ],
+      "230": [
+        -45.0,
+        -6.7
+      ],
+      "235": [
+        -43.1,
+        -19.6
+      ]
+    },
+    "local_calibration": "A robust curve fit registered 21 hand-marked points along the visible west-basin shoreline against the project’s OpenStreetMap water polygon using the embedded camera GPS and 486 m local height. RMS nearest-edge residual 7.3 pixels in a 960 × 638 preview. Height and attitude are approximate. Irregular park vegetation, source crop and differing shoreline dates limit accuracy. No horizon is present; retain only rays actually mapped into this image.",
+    "reference_ground_data": "assets/cartography/jamsil-osm.json.gz; OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright"
+  },
+  "landmarks": "Southern and southwestern neighborhoods beyond western Seokchon Lake; Magic Island near the lower edge, the fan-shaped lakeside play area and curved south-western shoreline, and Seoul Seokchon-dong Ancient Tombs near the left edge. Tancheon is visible in the distance.",
+  "secondary_sources_inspected": [
+    {
+      "page_id": 88876749,
+      "title": "Lotte World seen from Lotte World Tower.jpg",
+      "role": "5525 × 3674, same author and day, 25 mm/37 mm equivalent: excellent steeper view of the lake and theme park, but too steep for this middle-distance worker background."
+    },
+    {
+      "page_id": 88876750,
+      "title": "Westward view from Lotte World Tower.jpg",
+      "role": "5860 × 3896, 18 mm/27 mm equivalent, same author and day: offers west and Han River at horizon but not the west lake/garden sector toward 206–215 degrees."
+    },
+    {
+      "page_id": 109124882,
+      "title": "Lotte World Tower 10 (32750046783).jpg",
+      "role": "Korea.net 2017 opening press tour, 2860 × 4961 portrait view toward the main Lotte World roof; narrower framing, shallow sky/urban detail at the target SSW bearing."
+    }
+  ]
+}

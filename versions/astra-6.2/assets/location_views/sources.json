@@ -1,0 +1,72 @@
+{
+  "north": {
+    "title": "File:View to the north from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_north_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:41:32",
+    "width": 4032,
+    "height": 3024
+  },
+  "northeast": {
+    "title": "File:View to the northeast from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_northeast_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:42:35",
+    "width": 4032,
+    "height": 3024
+  },
+  "east": {
+    "title": "File:View to the east from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_east_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:43:56",
+    "width": 3921,
+    "height": 2941
+  },
+  "south": {
+    "title": "File:View to the south from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_south_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:45:01",
+    "width": 4032,
+    "height": 3024
+  },
+  "northwest": {
+    "title": "File:View to the northwest from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_northwest_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 18:02:28",
+    "width": 4032,
+    "height": 3024
+  },
+  "southeast": {
+    "title": "File:View to the southeast from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_southeast_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:45:21",
+    "width": 4032,
+    "height": 3024
+  },
+  "west": {
+    "title": "File:View to the west from Lotte World Tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_to_the_west_from_Lotte_World_Tower.jpg",
+    "artist": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-10-07 17:40:44",
+    "width": 4032,
+    "height": 3024
+  }
+}

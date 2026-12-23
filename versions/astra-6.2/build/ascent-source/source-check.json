@@ -1,0 +1,70 @@
+{
+  "sha256": "2d2a8a6ef097cbf7914e4c2875edbed494678c536fd166f169ee95e704f8c6ea",
+  "programme_frames": 2696,
+  "native_frames": 2976,
+  "sha256_wav": "bf33feb2fe3c086b858901e210c555e7f4c6883e1ccf0b362b7191126851abfd",
+  "objects": 4624,
+  "meshes": 1339,
+  "packed_images": 45,
+  "chapters": 15,
+  "cues": 15,
+  "camera_samples": [
+    [
+      1669,
+      "17 · The climbing shoe and the next lift"
+    ],
+    [
+      1748,
+      "Ascent | wall-fixed oblique, 19F"
+    ],
+    [
+      1772,
+      "Ascent | wall-fixed oblique, 19F"
+    ],
+    [
+      1815,
+      "17 · The climbing shoe and the next lift"
+    ],
+    [
+      2005,
+      "Growth 04 · 보 위의 데크와 전단 스터드 | on location"
+    ],
+    [
+      2075,
+      "Growth 05 · 철근을 덮는 슬래브 콘크리트 | on location"
+    ],
+    [
+      2128,
+      "Growth 05 · 철근을 덮는 슬래브 콘크리트 | on location"
+    ],
+    [
+      2197,
+      "Growth 06 · 반복된 작업층과 백 번째 바닥"
+    ],
+    [
+      2257,
+      "Growth 07 · 석촌호수에서 본 100층"
+    ],
+    [
+      2785,
+      "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    ],
+    [
+      2802,
+      "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    ],
+    [
+      2880,
+      "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    ],
+    [
+      2952,
+      "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    ],
+    [
+      2976,
+      "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+    ]
+  ],
+  "blender": "5.2.2 LTS"
+}

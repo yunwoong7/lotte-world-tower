@@ -1,0 +1,29 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>잠실 · 공정별 비교</title>
+<style>
+*{box-sizing:border-box}body{background:#101415;color:#f4efea;font:16px/1.55 system-ui,sans-serif;margin:4vw}
+h1{font-weight:550;font-size:clamp(23px,3vw,48px);letter-spacing:-.055em;margin:0}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:7px}header{justify-content:space-between;margin-bottom:24px}
+button,a{color:inherit;font:inherit;text-decoration:none;padding:7px 13px;background:#232b2d;border:1px solid transparent;border-radius:5px;cursor:pointer}
+button:hover,a:hover{border-color:#acd7ce}button[aria-pressed=true],#play{background:#b9e6da;color:#122422}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}video{width:100%;display:block;background:black;aspect-ratio:16/9}h2{font-weight:450;font-size:16px;color:#c0cbc9;margin:1.5em 0 .5em}p{color:#a9b1af;font-size:14px}input{width:100%;accent-color:#b9e6da;margin:24px 0 0} @media(max-width:850px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>잠실 2010–2017　공정별 비교</h1><a href="film/Jamsil%20-%204K.mp4">잠실 편 4K ↗</a></header>
+<nav><button id="play">함께 재생</button></nav>
+<main>
+<section><h2>6.3　잠실</h2><video playsinline muted preload="auto" src="film/Jamsil%20-%201080p.mp4"></video></section>
+<section><h2>6.2　서울, 555미터</h2><video playsinline muted preload="auto" src="../astra-6.2/film/Seoul%20555%20-%201080p.mp4"></video></section>
+</main>
+<input type="range" value="0" min="0" max="300" aria-label="구간 안에서 이동">
+<p>각 편에서 같은 공정을 다룬 구간을 3초씩 비교합니다. 소리는 꺼져 있습니다.</p>
+<script>
+const tracks=[...document.querySelectorAll('video')],slider=document.querySelector('input'),toggle=document.querySelector('#play')
+const cuts=[['굴착',4.8,.9],['기초 타설',14,11.8],['철골 인양',33,24],['층수 변화',49,50],['100층',54.5,55],['크라운',66.5,76],['유리 설치',44.55,88],['준공',81,94]]
+let sel=6,buttons=[]
+function pause(){tracks.forEach(v=>v.pause());toggle.textContent='함께 재생'}
+function seek(){tracks.forEach((v,j)=>v.currentTime=cuts[sel][j+1]+slider.value/100)}
+function choose(i){pause();sel=i;slider.value=0;seek();buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+cuts.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>choose(i);buttons.push(b);document.querySelector('nav').append(b)})
+slider.oninput=()=>{pause();seek()}
+toggle.onclick=()=>{if(!tracks[0].paused)return pause();if(+slider.value>=299)choose(sel);tracks.forEach(v=>v.play());toggle.textContent='일시 정지'}
+function frame(){if(!tracks[0].paused){slider.value=Math.round(100*(tracks[0].currentTime-cuts[sel][1]));if(+slider.value>=300){pause();seek()}}requestAnimationFrame(frame)}
+choose(sel);frame()
+</script></html>

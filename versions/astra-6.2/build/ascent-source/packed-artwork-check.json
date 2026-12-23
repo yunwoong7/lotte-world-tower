@@ -1,0 +1,86 @@
+{
+  "source_sha256": "2d2a8a6ef097cbf7914e4c2875edbed494678c536fd166f169ee95e704f8c6ea",
+  "artwork_sha256": "6c8da152452f3d94f2933f00fac12c78fc2a00fd617b9ca31084562b173e0e6e",
+  "native_reel_matches_edit": true,
+  "chapters": 15,
+  "fades": 15,
+  "frame_count": 2696,
+  "full_resolution_pixels_sampled": 230852,
+  "samples_by_cue": {
+    "16": {
+      "frame": 24,
+      "samples": 20242,
+      "within_5_rgb": 1.0
+    },
+    "287": {
+      "frame": 295,
+      "samples": 13749,
+      "within_5_rgb": 1.0
+    },
+    "797": {
+      "frame": 805,
+      "samples": 13304,
+      "within_5_rgb": 1.0
+    },
+    "940": {
+      "frame": 946,
+      "samples": 9998,
+      "within_5_rgb": 1.0
+    },
+    "1130": {
+      "frame": 1136,
+      "samples": 9752,
+      "within_5_rgb": 1.0
+    },
+    "1203": {
+      "frame": 1209,
+      "samples": 9166,
+      "within_5_rgb": 1.0
+    },
+    "1379": {
+      "frame": 1387,
+      "samples": 15990,
+      "within_5_rgb": 1.0
+    },
+    "1478": {
+      "frame": 1486,
+      "samples": 11256,
+      "within_5_rgb": 1.0
+    },
+    "1629": {
+      "frame": 1637,
+      "samples": 11572,
+      "within_5_rgb": 1.0
+    },
+    "1940": {
+      "frame": 1948,
+      "samples": 11711,
+      "within_5_rgb": 1.0
+    },
+    "2103": {
+      "frame": 2111,
+      "samples": 14098,
+      "within_5_rgb": 1.0
+    },
+    "2253": {
+      "frame": 2261,
+      "samples": 13171,
+      "within_5_rgb": 1.0
+    },
+    "2357": {
+      "frame": 2365,
+      "samples": 14477,
+      "within_5_rgb": 1.0
+    },
+    "2529": {
+      "frame": 2542,
+      "samples": 33151,
+      "within_5_rgb": 1.0
+    },
+    "2606": {
+      "frame": 2619,
+      "samples": 29215,
+      "within_5_rgb": 1.0
+    }
+  }
+}

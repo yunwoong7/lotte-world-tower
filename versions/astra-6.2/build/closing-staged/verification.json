@@ -1,0 +1,139 @@
+{
+  "programme_frames": 2696,
+  "fps": 24,
+  "composited_frames": 167,
+  "retained_camera_packets": 2529,
+  "removed_credit_range": [
+    2529,
+    2696
+  ],
+  "artwork_manifest": "assets/ascent_titles/film.json",
+  "artwork_manifest_sha256": "d1e981ec659ac81a2b4d4e8b58f63279c2802497742b1d3c75983493e9039d94",
+  "parent_source_sha256": "6b1bb4292f4c48906ca3033b6126d2307ccb93734ae432807b77ee0143df5598",
+  "files": {
+    "Seoul 555 - 4K.mp4": {
+      "sha256": "d2c0a6380a7ee5740df100b64b5872e62f7f0629b3c0b7af897ce74ea57ed98f",
+      "bytes": 383293373,
+      "frames": 2696,
+      "size": [
+        3840,
+        2160
+      ],
+      "unchanged_video_packets": 2529,
+      "audio_packets_and_timing_match": true,
+      "preserved_chapters": 15,
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744",
+      "closing_type": [
+        {
+          "text": "서울, 555미터 / Seoul, 555 Metres / 2017.04.03 / 롯데월드타워 정식 개장 / Lotte World Tower officially opens",
+          "program_range": [
+            2606,
+            2696
+          ],
+          "measured_frame": 2651,
+          "rows": {
+            "title_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 17.0
+            },
+            "title_en": {
+              "median_ink": 236.0,
+              "median_shadow": 15.0
+            },
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 16.0
+            },
+            "opening_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 15.0
+            },
+            "opening_en": {
+              "median_ink": 236.0,
+              "median_shadow": 16.0
+            }
+          }
+        }
+      ]
+    },
+    "Seoul 555 - 1080p.mp4": {
+      "sha256": "5559854d605619a2ee3c6a348666c28f28ed106454006227f32e92825ac7004d",
+      "bytes": 74116486,
+      "frames": 2696,
+      "size": [
+        1920,
+        1080
+      ],
+      "unchanged_video_packets": 2529,
+      "audio_packets_and_timing_match": true,
+      "preserved_chapters": 15,
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744",
+      "closing_type": [
+        {
+          "text": "서울, 555미터 / Seoul, 555 Metres / 2017.04.03 / 롯데월드타워 정식 개장 / Lotte World Tower officially opens",
+          "program_range": [
+            2606,
+            2696
+          ],
+          "measured_frame": 2651,
+          "rows": {
+            "title_ko": {
+              "median_ink": 248.0,
+              "median_shadow": 19.0
+            },
+            "title_en": {
+              "median_ink": 239.0,
+              "median_shadow": 16.0
+            },
+            "date": {
+              "median_ink": 234.0,
+              "median_shadow": 16.0
+            },
+            "opening_ko": {
+              "median_ink": 250.0,
+              "median_shadow": 15.0
+            },
+            "opening_en": {
+              "median_ink": 239.0,
+              "median_shadow": 16.0
+            }
+          }
+        }
+      ]
+    },
+    "Seoul 555 - Construction.mp4": {
+      "sha256": "2b3b60265ecdd976db34c3f531779fca6753241b40ea761dfa1885e1afeca0ad",
+      "frames": 1104,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 26762948,
+      "audio_sha256": "12168870fe5825ea54f18b324f3468713e4a90f6a42ef455b7871e81c78a3636",
+      "identical_to_perimeter_release": true
+    },
+    "Seoul 555 - 107F.mp4": {
+      "sha256": "6c667cc0b4f885a2b1807943f031fe184ba675c71ea91f0990c94fb811f08be9",
+      "frames": 90,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2136924,
+      "audio_sha256": "7ffc4510ede227782c8f9fcb6bcc365ff761d13b56dc024a78b4fecaadf9b9f4",
+      "identical_to_perimeter_release": true
+    },
+    "Seoul 555 - Material Studies.mp4": {
+      "sha256": "c74ac869932dac9d80e994104be9f3de3ee88d063042ad5d23768b16383336cc",
+      "frames": 432,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 10736635,
+      "audio_sha256": "f579e9712a255117ad47541e6c7ee6181e5fd8f1bd6e473f856f6d4c88f60113",
+      "identical_to_perimeter_release": true
+    }
+  },
+  "poster_sha256": "e0872e8f75963c150ecf514c9bd9c490751ed4a139d0f7978b7a411ffa69b83e"
+}

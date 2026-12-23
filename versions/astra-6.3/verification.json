@@ -1,0 +1,25 @@
+{
+  "seconds": 91,
+  "fps": 24,
+  "channels": 2,
+  "sample_rate": 48000,
+  "chapters": 20,
+  "outputs": [
+    {
+      "file": "Jamsil - 1080p.mp4",
+      "sha256": "fe3efdeb29e2baa8b4faa422c2f7df9e0aad04076ba735351395ddda88bb6dc4",
+      "width": 1920,
+      "height": 1080,
+      "decoded": 2184,
+      "audio": "930832b09e24a9ac09f0ab27eee03a8920bb65cab48fd2a435f6e73514e85b90"
+    },
+    {
+      "file": "Jamsil - 4K.mp4",
+      "sha256": "7ce24d66dfb3ba8750e060041c21b70caace2ea62c889c90a81b63e586c67863",
+      "width": 3840,
+      "height": 2160,
+      "decoded": 2184,
+      "audio": "930832b09e24a9ac09f0ab27eee03a8920bb65cab48fd2a435f6e73514e85b90"
+    }
+  ]
+}

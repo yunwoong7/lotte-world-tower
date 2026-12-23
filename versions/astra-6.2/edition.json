@@ -1,0 +1,41 @@
+{
+  "edition": "astra-6.2",
+  "model": "Astra 6.2",
+  "status": "released",
+  "release_receipt": "build/closing-delivery-check.json",
+  "programme": {
+    "fps": 24,
+    "frames": 2696,
+    "chapters": 15,
+    "title_cues": 14
+  },
+  "outputs": {
+    "blend": "Seoul 555.blend",
+    "audio": "Seoul 555 - Documentary.wav",
+    "masters": {
+      "4K": "film/Seoul 555 - 4K.mp4",
+      "1080p": "film/Seoul 555 - 1080p.mp4"
+    },
+    "excerpts": [
+      "film/Seoul 555 - Construction.mp4",
+      "film/Seoul 555 - 107F.mp4",
+      "film/Seoul 555 - Material Studies.mp4"
+    ],
+    "ending": "build/closing-staged/Ending.mp4"
+  },
+  "checksums": "baseline.sha256",
+  "checksum_scope": "Source scripts, research, assets, both WAVs, packed scene, film directory, production README and the listed review files. Historical render caches under build are excluded.",
+  "review_files": [
+    "build/perimeter-review/support-check.json",
+    "build/ascent-core/check.json",
+    "build/ascent-deck/verification.json",
+    "build/ascent-growth/states.json",
+    "build/edition-structure-check/mechanical-contact.json",
+    "build/closing-staged/verification.json",
+    "build/closing-source/verification.json",
+    "build/closing-delivery-check.json",
+    "build/closing-staged/Ending.mp4",
+    "build/perimeter-review/16F-edge-comparison.mp4",
+    "build/perimeter-review/perimeter-before-after.jpg"
+  ]
+}

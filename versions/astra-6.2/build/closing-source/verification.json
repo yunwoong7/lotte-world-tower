@@ -1,0 +1,470 @@
+{
+  "file": "Seoul 555.blend",
+  "sha256": "eafe2761420e38354c6ac9d55ccef2109254e636f5ad22cd9a8a46284e4ccb47",
+  "blender": "5.2.2 LTS",
+  "manifest_sha256": "d1e981ec659ac81a2b4d4e8b58f63279c2802497742b1d3c75983493e9039d94",
+  "packed_title_pngs": {
+    "plate-0016.png": "b89dc68c25902bd4473652529c63757dc81d6b5f1da93f5d4070ce8d43ffd1d4",
+    "plate-0287.png": "9bb57dae2cdefb679457f50b00f8bf6e72151d8344eccd67163ebbe8b766a8c5",
+    "plate-0797.png": "339865d54e36d0313273e9571c8ec73f2eadb1febfd46050c24edfa7ea56198b",
+    "plate-0940.png": "03e30d1f8c93f06838443916a65930aee4d8ac6f2433a530f09d520c8b3ce116",
+    "plate-1130.png": "2c7f9427bcba13f3c6516195817ff1cd75c1d33c8ea7f70ccde40a1004da83a2",
+    "plate-1203.png": "c781e3fd9af69ea573e8560e10dcb91fdd79cc5e47bf411d80d88793f81be40f",
+    "plate-1379.png": "6520d9dc4152c5f79d9027244369077bf1f52de304efa23138c921a5bf06f602",
+    "plate-1478.png": "03d562d65625193d0f14df1e935ace71c260fc881f38d33fb72e8c436ca4b0a7",
+    "plate-1629.png": "8b5fa5ea48d61675a269b0a433c7769344e5ba650b7411bb31dac484c18a8b76",
+    "plate-1940.png": "8f53e3ea9ed47550dda9a63d9e756888700f3805bf9bf68c9301724f6b729e34",
+    "plate-2103.png": "5cada449409ade7627ad50a900916fec1df5fddad41014fde6f58fbdcd8a9d24",
+    "plate-2253.png": "1872b933ccfbce6912787ec961f78c0fe4a947779373cf2a26a6e8a51357eb2d",
+    "plate-2357.png": "1e4e72a01659686cc1904c96df592ae4c783037f362a91eadfd0b6c47625ec75",
+    "plate-2606.png": "6d13f31aa22f9c8c7f85683d66c97c786f7fd969ef842ac8d9112597aa125e15"
+  },
+  "artwork_midtones": {
+    "16": {
+      "frame": 24,
+      "samples": 20242,
+      "within_5_rgb": 1.0
+    },
+    "287": {
+      "frame": 295,
+      "samples": 13749,
+      "within_5_rgb": 1.0
+    },
+    "797": {
+      "frame": 805,
+      "samples": 13304,
+      "within_5_rgb": 1.0
+    },
+    "940": {
+      "frame": 946,
+      "samples": 9998,
+      "within_5_rgb": 1.0
+    },
+    "1130": {
+      "frame": 1136,
+      "samples": 9752,
+      "within_5_rgb": 1.0
+    },
+    "1203": {
+      "frame": 1209,
+      "samples": 9166,
+      "within_5_rgb": 1.0
+    },
+    "1379": {
+      "frame": 1387,
+      "samples": 15990,
+      "within_5_rgb": 1.0
+    },
+    "1478": {
+      "frame": 1486,
+      "samples": 11256,
+      "within_5_rgb": 1.0
+    },
+    "1629": {
+      "frame": 1637,
+      "samples": 11572,
+      "within_5_rgb": 1.0
+    },
+    "1940": {
+      "frame": 1948,
+      "samples": 11711,
+      "within_5_rgb": 1.0
+    },
+    "2103": {
+      "frame": 2111,
+      "samples": 14098,
+      "within_5_rgb": 1.0
+    },
+    "2253": {
+      "frame": 2261,
+      "samples": 13171,
+      "within_5_rgb": 1.0
+    },
+    "2357": {
+      "frame": 2365,
+      "samples": 14477,
+      "within_5_rgb": 1.0
+    },
+    "2606": {
+      "frame": 2619,
+      "samples": 29215,
+      "within_5_rgb": 1.0
+    }
+  },
+  "chapters": {
+    "잠실 굴착": "Excavation in Jamsil",
+    "기초 철근 결속": "Tying the foundation rebar",
+    "매트 기초 타설": "Pouring the mat foundation",
+    "코어와 35층 철골보": "The core and the 35th-floor girder",
+    "35층 거치 접합": "Bolting the seated girder on the 35th floor",
+    "35층 트러스 데크와 타설": "Truss deck and concrete on the 35th floor",
+    "35층에서 100층 코어까지": "From the 35th floor to the 100th-floor core",
+    "100층 코어와 작업층": "The 100th-floor core and the work deck",
+    "107층 작업과 상부 부재 안착": "Work on the 107th floor and setting the upper steel",
+    "열린 강관과 상부 접합부": "An open steel tube and its upper connection",
+    "절단면에서 크라운으로": "From the cut end to the crown",
+    "철골 최고점과 외장 인양": "Topping out and lifting the façade panels",
+    "유리 유닛의 안쪽": "The interior face of a glass panel",
+    "준공과 개장 전야": "Completion and the eve of opening",
+    "서호의 잔광": "Afterglow on the West Lake"
+  },
+  "edit_markers": [
+    [
+      1,
+      "잠실 굴착 | Excavation in Jamsil"
+    ],
+    [
+      103,
+      "기초 철근 결속 | Tying the foundation rebar"
+    ],
+    [
+      271,
+      "매트 기초 타설 | Pouring the mat foundation"
+    ],
+    [
+      369,
+      "코어와 35층 철골보 | Core and 35F girder"
+    ],
+    [
+      453,
+      "상승 장치 | Climbing shoe"
+    ],
+    [
+      621,
+      "코어와 메가기둥 | Core to mega-column"
+    ],
+    [
+      532,
+      "코어 안쪽 | Inside the core"
+    ],
+    [
+      599,
+      "발판 안착 | Formwork landing"
+    ],
+    [
+      789,
+      "35층 거치 접합 | Bolting the seated girder"
+    ],
+    [
+      825,
+      "볼트와 소켓 | Bolt and socket"
+    ],
+    [
+      933,
+      "35층 트러스 데크와 타설 | 35F truss deck and pour"
+    ],
+    [
+      1003,
+      "슬래브 타설 | Pouring the slab"
+    ],
+    [
+      1125,
+      "35층에서 100층 코어까지 | 35F to the 100F core"
+    ],
+    [
+      1317,
+      "100층 코어와 작업층 | 100F core and work deck"
+    ],
+    [
+      1377,
+      "호수에서 본 100층 | 100 floors from the lake"
+    ],
+    [
+      1563,
+      "상부 철골 접합 | Upper steel connection"
+    ],
+    [
+      1473,
+      "107층 작업과 상부 부재 안착 | 107F and upper steel"
+    ],
+    [
+      1621,
+      "열린 강관과 상부 접합부 | Open tube connection"
+    ],
+    [
+      1765,
+      "절단면에서 크라운으로 | Cut end to crown"
+    ],
+    [
+      1933,
+      "철골 최고점과 외장 인양 | Topping out and cladding"
+    ],
+    [
+      1995,
+      "외장 인양 | Hoisting the façade"
+    ],
+    [
+      2095,
+      "유리 유닛의 안쪽 | The interior face of a glass panel"
+    ],
+    [
+      2239,
+      "준공과 개장 전야 | Completion and the eve of opening"
+    ],
+    [
+      2349,
+      "동쪽 외벽의 빛 | Light on the east face"
+    ],
+    [
+      2457,
+      "금빛 불꽃 | Gold fireworks"
+    ],
+    [
+      2601,
+      "서호의 잔광 | Afterglow on the West Lake"
+    ]
+  ],
+  "native_and_sound": {
+    "scene": "서울, 555미터 | Lotte World Tower",
+    "scenes": 2,
+    "objects": 4650,
+    "mesh_faces": 2880515,
+    "camera_markers": [
+      [
+        1,
+        "01 · The excavation",
+        "01 · The excavation | on location"
+      ],
+      [
+        103,
+        "02 · The mat",
+        "02 · Under the delivery hose | on location"
+      ],
+      [
+        201,
+        "03 · Above ground",
+        "Service road, rising core"
+      ],
+      [
+        306,
+        "04 · The climbing core",
+        "04 · The climbing core"
+      ],
+      [
+        379,
+        "05 · One hundred floors",
+        "Hundred floors across the lake"
+      ],
+      [
+        571,
+        "07 · The connection",
+        "07 · The connection"
+      ],
+      [
+        629,
+        "08 · Topping out",
+        "08 · Topping out"
+      ],
+      [
+        691,
+        "09 · Closing the skin",
+        "09 · Closing the skin | unit and recessed sill"
+      ],
+      [
+        791,
+        "10 · Blue hour",
+        "10 · Blue hour | pedestrian level at Seokchon Lake"
+      ],
+      [
+        481,
+        "06 · 볼트를 조이는 철골공",
+        "06 · 볼트를 조이는 철골공"
+      ],
+      [
+        1153,
+        "13 · At the rebar saddle",
+        "13 · At the rebar saddle"
+      ],
+      [
+        1321,
+        "14 · From cut steel to the lantern",
+        "14 · From cut steel to the lantern"
+      ],
+      [
+        901,
+        "11 · Rising light on the east elevation",
+        "11 · Rising light on the east elevation"
+      ],
+      [
+        1009,
+        "12 · Downwind of the gold crown",
+        "12 · Downwind of the gold crown"
+      ],
+      [
+        1489,
+        "15 · The lights from the south bank",
+        "15 · The lights from the south bank"
+      ],
+      [
+        1585,
+        "Growth 01 · 코어가 바닥보다 앞서다",
+        "Growth 01 · 코어가 바닥보다 앞서다"
+      ],
+      [
+        2197,
+        "Growth 06 · 반복된 작업층과 백 번째 바닥",
+        "Growth 06 · 반복된 작업층과 백 번째 바닥"
+      ],
+      [
+        2257,
+        "Growth 07 · 석촌호수에서 본 100층",
+        "Growth 07 · 석촌호수에서 본 100층"
+      ],
+      [
+        1669,
+        "17 · The climbing shoe and the next lift",
+        "17 · The climbing shoe and the next lift"
+      ],
+      [
+        1837,
+        "Growth 03 · From the core to the mega-column",
+        "Growth 03 · From the core to the mega-column"
+      ],
+      [
+        2005,
+        "Growth 04 · 보 위의 데크와 전단 스터드",
+        "Growth 04 · 보 위의 데크와 전단 스터드 | on location"
+      ],
+      [
+        2075,
+        "Growth 05 · 철근을 덮는 슬래브 콘크리트",
+        "Growth 05 · 철근을 덮는 슬래브 콘크리트 | on location"
+      ],
+      [
+        1748,
+        "17B · Core rise inside the clear shaft",
+        "Ascent | wall-fixed oblique, 19F"
+      ],
+      [
+        1815,
+        "17 · Core rise, clear of landing",
+        "17 · The climbing shoe and the next lift"
+      ],
+      [
+        2353,
+        "Edition 01a · 35층 보의 받침 발판",
+        "Edition 01a · 35층 보의 받침 발판"
+      ],
+      [
+        2389,
+        "Edition 01b · 볼트와 소켓의 맞물림",
+        "Edition 01b · 볼트와 소켓의 맞물림"
+      ],
+      [
+        2497,
+        "Crown · 열린 강관의 접합 턱을 따라서",
+        "Crown · 열린 강관의 접합 턱을 따라서"
+      ],
+      [
+        2641,
+        "Glass 02 · 유리 안쪽에서 잠실로",
+        "Glass 02 · 유리 안쪽에서 잠실로"
+      ],
+      [
+        2785,
+        "Ascent · 한 시점에서 본 35층에서 100층 코어까지",
+        "Ascent · 한 시점에서 본 35층에서 100층 코어까지"
+      ]
+    ],
+    "picture_ranges": [
+      [
+        1,
+        102,
+        1,
+        102
+      ],
+      [
+        103,
+        270,
+        1153,
+        1320
+      ],
+      [
+        271,
+        368,
+        103,
+        200
+      ],
+      [
+        369,
+        788,
+        1585,
+        2004
+      ],
+      [
+        789,
+        932,
+        2353,
+        2496
+      ],
+      [
+        933,
+        1124,
+        2005,
+        2196
+      ],
+      [
+        1125,
+        1316,
+        2785,
+        2976
+      ],
+      [
+        1317,
+        1472,
+        2197,
+        2352
+      ],
+      [
+        1473,
+        1620,
+        481,
+        628
+      ],
+      [
+        1621,
+        1764,
+        2497,
+        2640
+      ],
+      [
+        1765,
+        1932,
+        1321,
+        1488
+      ],
+      [
+        1933,
+        2094,
+        629,
+        790
+      ],
+      [
+        2095,
+        2238,
+        2641,
+        2784
+      ],
+      [
+        2239,
+        2600,
+        791,
+        1152
+      ],
+      [
+        2601,
+        2696,
+        1489,
+        1584
+      ]
+    ],
+    "sound_frames": 2696,
+    "sound_sha256": "bf33feb2fe3c086b858901e210c555e7f4c6883e1ccf0b362b7191126851abfd"
+  },
+  "fade_to_black": [
+    2660,
+    2696
+  ],
+  "programme_frames": 2696,
+  "fps": 24
+}

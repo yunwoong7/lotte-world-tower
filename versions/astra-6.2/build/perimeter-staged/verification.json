@@ -1,0 +1,777 @@
+{
+  "job_id": "bdc2049c75d347d1",
+  "source_sha256": "6b1bb4292f4c48906ca3033b6126d2307ccb93734ae432807b77ee0143df5598",
+  "frames": 2696,
+  "fps": 24,
+  "rendered_frames": 756,
+  "picture_cues": 15,
+  "mix_sha256": "bf33feb2fe3c086b858901e210c555e7f4c6883e1ccf0b362b7191126851abfd",
+  "artwork_manifest_sha256": "6c8da152452f3d94f2933f00fac12c78fc2a00fd617b9ca31084562b173e0e6e",
+  "programme_ranges": [
+    [
+      369,
+      452
+    ],
+    [
+      453,
+      531
+    ],
+    [
+      532,
+      598
+    ],
+    [
+      599,
+      620
+    ],
+    [
+      621,
+      788
+    ],
+    [
+      789,
+      824
+    ],
+    [
+      825,
+      932
+    ],
+    [
+      933,
+      1002
+    ],
+    [
+      1003,
+      1124
+    ]
+  ],
+  "files": {
+    "Seoul 555 - 4K.mp4": {
+      "sha256": "53240b4da0a8339eab2d063edfdd534adb2c133e77127600837dff13ca6764a6",
+      "frames": 2696,
+      "size": [
+        3840,
+        2160
+      ],
+      "bytes": 381935937,
+      "chapters": 15,
+      "audio_packets_and_timing_match": true,
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744",
+      "unchanged_video_packets": 1940,
+      "minimum_native_correlation": 0.9993158068483767,
+      "titles": [
+        {
+          "text": "2010.11.11 / 잠실, 롯데월드타워 건축허가 / Jamsil · Building permit issued for Lotte World Tower",
+          "program_range": [
+            16,
+            91
+          ],
+          "measured_frame": 53,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 20.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 17.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 17.0
+            }
+          }
+        },
+        {
+          "text": "2011.06.04–05 / 기초 콘크리트 타설 / Pouring the concrete foundation",
+          "program_range": [
+            287,
+            345
+          ],
+          "measured_frame": 316,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 16.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 19.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "35층 철골보 볼트 체결 / Bolting the 35th-floor girder",
+          "program_range": [
+            797,
+            874
+          ],
+          "measured_frame": 835,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 20.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "35층 트러스 데크 / Truss deck on the 35th floor",
+          "program_range": [
+            940,
+            1021
+          ],
+          "measured_frame": 980,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 21.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "35층 작업 바닥 / Work deck on the 35th floor",
+          "program_range": [
+            1130,
+            1181
+          ],
+          "measured_frame": 1155,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 24.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "2014.04.30 / 71층 · 높이 305m / 71st floor · 305 m",
+          "program_range": [
+            1203,
+            1259
+          ],
+          "measured_frame": 1231,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 22.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 27.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "2015.03.24 / 중앙 코어 100층 도달 / The concrete core reaches the 100th floor",
+          "program_range": [
+            1379,
+            1446
+          ],
+          "measured_frame": 1412,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 20.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 21.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "107층 작업 발판 / On the 107th-floor work platform",
+          "program_range": [
+            1478,
+            1556
+          ],
+          "measured_frame": 1517,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 19.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "강관 안쪽의 용접부 / The weld inside a steel tube",
+          "program_range": [
+            1629,
+            1706
+          ],
+          "measured_frame": 1667,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 16.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 15.0
+            }
+          }
+        },
+        {
+          "text": "2016.03.16 / 마지막 철골, 555m / Final steelwork at 555 m",
+          "program_range": [
+            1940,
+            1991
+          ],
+          "measured_frame": 1965,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 20.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 19.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 17.0
+            }
+          }
+        },
+        {
+          "text": "유리 외장 패널의 안쪽 / A glass façade panel from the inside",
+          "program_range": [
+            2103,
+            2180
+          ],
+          "measured_frame": 2141,
+          "rows": {
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 23.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "2016.12 / 롯데월드타워 완공 / Lotte World Tower completed",
+          "program_range": [
+            2253,
+            2314
+          ],
+          "measured_frame": 2283,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 17.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 19.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 19.0
+            }
+          }
+        },
+        {
+          "text": "2017.04.02 / 석촌호수, 개장 전야 / Seokchon Lake on the eve of opening",
+          "program_range": [
+            2357,
+            2420
+          ],
+          "measured_frame": 2388,
+          "rows": {
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 15.0
+            },
+            "ko": {
+              "median_ink": 245.0,
+              "median_shadow": 15.0
+            },
+            "en": {
+              "median_ink": 236.0,
+              "median_shadow": 15.0
+            }
+          }
+        },
+        {
+          "text": "지도 자료 © OpenStreetMap 기여자 / Map data © OpenStreetMap contributors / 2017년 코페르니쿠스 센티널 자료를 수정해 사용 / Contains modified Copernicus Sentinel data 2017 / 서울 실경 사진 © Christophe95, Tristan Surtel · CC BY-SA 4.0 / Seoul views © Christophe95, Tristan Surtel · CC BY-SA 4.0",
+          "program_range": [
+            2529,
+            2696
+          ],
+          "measured_frame": 2612,
+          "rows": {
+            "map_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 16.0
+            },
+            "map_en": {
+              "median_ink": 236.0,
+              "median_shadow": 16.0
+            },
+            "satellite_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 15.0
+            },
+            "satellite_en": {
+              "median_ink": 236.0,
+              "median_shadow": 15.0
+            },
+            "photo_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 16.0
+            },
+            "photo_en": {
+              "median_ink": 236.0,
+              "median_shadow": 17.0
+            }
+          }
+        },
+        {
+          "text": "서울, 555미터 / Seoul, 555 Metres / 2017.04.03 / 롯데월드타워 정식 개장 / Lotte World Tower officially opens",
+          "program_range": [
+            2606,
+            2696
+          ],
+          "measured_frame": 2651,
+          "rows": {
+            "title_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 17.0
+            },
+            "title_en": {
+              "median_ink": 236.0,
+              "median_shadow": 15.0
+            },
+            "date": {
+              "median_ink": 222.0,
+              "median_shadow": 16.0
+            },
+            "opening_ko": {
+              "median_ink": 245.0,
+              "median_shadow": 15.0
+            },
+            "opening_en": {
+              "median_ink": 236.0,
+              "median_shadow": 16.0
+            }
+          }
+        }
+      ]
+    },
+    "Seoul 555 - 1080p.mp4": {
+      "sha256": "33288b24cd9045ba84c633b39836bb865b0e3eeeacee7c95a5c6861b762c7c14",
+      "frames": 2696,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 74030810,
+      "chapters": 15,
+      "audio_packets_and_timing_match": true,
+      "audio_sha256": "367328ba832fb132d193103a73a32545d6d336dd352b58f53f5a9392471ad744",
+      "unchanged_video_packets": 1940,
+      "minimum_native_correlation": 0.9993362215069049,
+      "titles": [
+        {
+          "text": "2010.11.11 / 잠실, 롯데월드타워 건축허가 / Jamsil · Building permit issued for Lotte World Tower",
+          "program_range": [
+            16,
+            91
+          ],
+          "measured_frame": 53,
+          "rows": {
+            "date": {
+              "median_ink": 232.5,
+              "median_shadow": 22.0
+            },
+            "ko": {
+              "median_ink": 252.0,
+              "median_shadow": 19.0
+            },
+            "en": {
+              "median_ink": 246.0,
+              "median_shadow": 19.0
+            }
+          }
+        },
+        {
+          "text": "2011.06.04–05 / 기초 콘크리트 타설 / Pouring the concrete foundation",
+          "program_range": [
+            287,
+            345
+          ],
+          "measured_frame": 316,
+          "rows": {
+            "date": {
+              "median_ink": 231.0,
+              "median_shadow": 17.0
+            },
+            "ko": {
+              "median_ink": 250.0,
+              "median_shadow": 20.0
+            },
+            "en": {
+              "median_ink": 245.0,
+              "median_shadow": 21.0
+            }
+          }
+        },
+        {
+          "text": "35층 철골보 볼트 체결 / Bolting the 35th-floor girder",
+          "program_range": [
+            797,
+            874
+          ],
+          "measured_frame": 835,
+          "rows": {
+            "ko": {
+              "median_ink": 250.0,
+              "median_shadow": 22.0
+            },
+            "en": {
+              "median_ink": 247.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "35층 트러스 데크 / Truss deck on the 35th floor",
+          "program_range": [
+            940,
+            1021
+          ],
+          "measured_frame": 980,
+          "rows": {
+            "ko": {
+              "median_ink": 254.0,
+              "median_shadow": 23.0
+            },
+            "en": {
+              "median_ink": 248.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "35층 작업 바닥 / Work deck on the 35th floor",
+          "program_range": [
+            1130,
+            1181
+          ],
+          "measured_frame": 1155,
+          "rows": {
+            "ko": {
+              "median_ink": 254.0,
+              "median_shadow": 26.0
+            },
+            "en": {
+              "median_ink": 246.0,
+              "median_shadow": 24.0
+            }
+          }
+        },
+        {
+          "text": "2014.04.30 / 71층 · 높이 305m / 71st floor · 305 m",
+          "program_range": [
+            1203,
+            1259
+          ],
+          "measured_frame": 1231,
+          "rows": {
+            "date": {
+              "median_ink": 233.0,
+              "median_shadow": 23.0
+            },
+            "ko": {
+              "median_ink": 250.0,
+              "median_shadow": 29.0
+            },
+            "en": {
+              "median_ink": 249.0,
+              "median_shadow": 24.0
+            }
+          }
+        },
+        {
+          "text": "2015.03.24 / 중앙 코어 100층 도달 / The concrete core reaches the 100th floor",
+          "program_range": [
+            1379,
+            1446
+          ],
+          "measured_frame": 1412,
+          "rows": {
+            "date": {
+              "median_ink": 232.0,
+              "median_shadow": 21.0
+            },
+            "ko": {
+              "median_ink": 252.0,
+              "median_shadow": 22.0
+            },
+            "en": {
+              "median_ink": 247.0,
+              "median_shadow": 21.0
+            }
+          }
+        },
+        {
+          "text": "107층 작업 발판 / On the 107th-floor work platform",
+          "program_range": [
+            1478,
+            1556
+          ],
+          "measured_frame": 1517,
+          "rows": {
+            "ko": {
+              "median_ink": 252.0,
+              "median_shadow": 20.0
+            },
+            "en": {
+              "median_ink": 247.0,
+              "median_shadow": 22.0
+            }
+          }
+        },
+        {
+          "text": "강관 안쪽의 용접부 / The weld inside a steel tube",
+          "program_range": [
+            1629,
+            1706
+          ],
+          "measured_frame": 1667,
+          "rows": {
+            "ko": {
+              "median_ink": 253.0,
+              "median_shadow": 16.0
+            },
+            "en": {
+              "median_ink": 245.0,
+              "median_shadow": 16.0
+            }
+          }
+        },
+        {
+          "text": "2016.03.16 / 마지막 철골, 555m / Final steelwork at 555 m",
+          "program_range": [
+            1940,
+            1991
+          ],
+          "measured_frame": 1965,
+          "rows": {
+            "date": {
+              "median_ink": 233.0,
+              "median_shadow": 21.0
+            },
+            "ko": {
+              "median_ink": 253.0,
+              "median_shadow": 21.0
+            },
+            "en": {
+              "median_ink": 243.0,
+              "median_shadow": 19.0
+            }
+          }
+        },
+        {
+          "text": "유리 외장 패널의 안쪽 / A glass façade panel from the inside",
+          "program_range": [
+            2103,
+            2180
+          ],
+          "measured_frame": 2141,
+          "rows": {
+            "ko": {
+              "median_ink": 253.0,
+              "median_shadow": 26.0
+            },
+            "en": {
+              "median_ink": 246.0,
+              "median_shadow": 24.0
+            }
+          }
+        },
+        {
+          "text": "2016.12 / 롯데월드타워 완공 / Lotte World Tower completed",
+          "program_range": [
+            2253,
+            2314
+          ],
+          "measured_frame": 2283,
+          "rows": {
+            "date": {
+              "median_ink": 230.0,
+              "median_shadow": 20.0
+            },
+            "ko": {
+              "median_ink": 249.0,
+              "median_shadow": 20.0
+            },
+            "en": {
+              "median_ink": 243.0,
+              "median_shadow": 20.0
+            }
+          }
+        },
+        {
+          "text": "2017.04.02 / 석촌호수, 개장 전야 / Seokchon Lake on the eve of opening",
+          "program_range": [
+            2357,
+            2420
+          ],
+          "measured_frame": 2388,
+          "rows": {
+            "date": {
+              "median_ink": 232.0,
+              "median_shadow": 14.0
+            },
+            "ko": {
+              "median_ink": 250.0,
+              "median_shadow": 14.0
+            },
+            "en": {
+              "median_ink": 248.0,
+              "median_shadow": 13.0
+            }
+          }
+        },
+        {
+          "text": "지도 자료 © OpenStreetMap 기여자 / Map data © OpenStreetMap contributors / 2017년 코페르니쿠스 센티널 자료를 수정해 사용 / Contains modified Copernicus Sentinel data 2017 / 서울 실경 사진 © Christophe95, Tristan Surtel · CC BY-SA 4.0 / Seoul views © Christophe95, Tristan Surtel · CC BY-SA 4.0",
+          "program_range": [
+            2529,
+            2696
+          ],
+          "measured_frame": 2612,
+          "rows": {
+            "map_ko": {
+              "median_ink": 249.0,
+              "median_shadow": 17.0
+            },
+            "map_en": {
+              "median_ink": 246.0,
+              "median_shadow": 15.0
+            },
+            "satellite_ko": {
+              "median_ink": 253.0,
+              "median_shadow": 15.0
+            },
+            "satellite_en": {
+              "median_ink": 245.0,
+              "median_shadow": 15.0
+            },
+            "photo_ko": {
+              "median_ink": 253.0,
+              "median_shadow": 17.0
+            },
+            "photo_en": {
+              "median_ink": 243.0,
+              "median_shadow": 17.0
+            }
+          }
+        },
+        {
+          "text": "서울, 555미터 / Seoul, 555 Metres / 2017.04.03 / 롯데월드타워 정식 개장 / Lotte World Tower officially opens",
+          "program_range": [
+            2606,
+            2696
+          ],
+          "measured_frame": 2651,
+          "rows": {
+            "title_ko": {
+              "median_ink": 248.0,
+              "median_shadow": 19.0
+            },
+            "title_en": {
+              "median_ink": 239.0,
+              "median_shadow": 15.0
+            },
+            "date": {
+              "median_ink": 233.0,
+              "median_shadow": 16.0
+            },
+            "opening_ko": {
+              "median_ink": 250.0,
+              "median_shadow": 15.0
+            },
+            "opening_en": {
+              "median_ink": 239.0,
+              "median_shadow": 15.0
+            }
+          }
+        }
+      ]
+    },
+    "Seoul 555 - Construction.mp4": {
+      "sha256": "2b3b60265ecdd976db34c3f531779fca6753241b40ea761dfa1885e1afeca0ad",
+      "frames": 1104,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 26762948,
+      "chapters": 5,
+      "audio_packets_and_timing_match": true,
+      "audio_sha256": "12168870fe5825ea54f18b324f3468713e4a90f6a42ef455b7871e81c78a3636",
+      "matches_hd": true,
+      "bit_identical_to_previous": false
+    },
+    "Seoul 555 - 107F.mp4": {
+      "sha256": "6c667cc0b4f885a2b1807943f031fe184ba675c71ea91f0990c94fb811f08be9",
+      "frames": 90,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2136924,
+      "chapters": 1,
+      "audio_packets_and_timing_match": true,
+      "audio_sha256": "7ffc4510ede227782c8f9fcb6bcc365ff761d13b56dc024a78b4fecaadf9b9f4",
+      "matches_hd": true,
+      "bit_identical_to_previous": true
+    },
+    "Seoul 555 - Material Studies.mp4": {
+      "sha256": "c74ac869932dac9d80e994104be9f3de3ee88d063042ad5d23768b16383336cc",
+      "frames": 432,
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 10736635,
+      "chapters": 3,
+      "audio_packets_and_timing_match": true,
+      "audio_sha256": "f579e9712a255117ad47541e6c7ee6181e5fd8f1bd6e473f856f6d4c88f60113",
+      "matches_hd": true,
+      "bit_identical_to_previous": false
+    }
+  },
+  "poster_sha256": "e0872e8f75963c150ecf514c9bd9c490751ed4a139d0f7978b7a411ffa69b83e"
+}

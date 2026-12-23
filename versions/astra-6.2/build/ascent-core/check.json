@@ -1,0 +1,53 @@
+{
+  "source": "src/ascending_core.py",
+  "sha256": "61e5199c2e6dd218b68aea1930d9c50903fbeb2e29b59a6f50c5f1c45b65fa12",
+  "native_frames": [
+    1669,
+    1836
+  ],
+  "stationary_camera": [
+    1748,
+    1814
+  ],
+  "new_render_objects": 7,
+  "new_scene_objects": 8,
+  "timeline_markers_preserved": 28,
+  "first_and_last": [
+    {
+      "frame": 1748,
+      "seam": [
+        0.178706,
+        0.251467
+      ],
+      "hole": [
+        0.135808,
+        0.397806
+      ],
+      "toe_board": [
+        0.3338,
+        0.108025
+      ],
+      "lift_m": 2.66818,
+      "nearest_probe_m": 8.0437
+    },
+    {
+      "frame": 1814,
+      "seam": [
+        0.178706,
+        0.251467
+      ],
+      "hole": [
+        0.135808,
+        0.397806
+      ],
+      "toe_board": [
+        0.32858,
+        0.570822
+      ],
+      "lift_m": 4.5,
+      "nearest_probe_m": 8.0437
+    }
+  ],
+  "minimum_clearance_of_three_camera_rays_m": 7.1628,
+  "checked_frames": 67
+}

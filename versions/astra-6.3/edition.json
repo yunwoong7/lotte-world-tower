@@ -1,0 +1,163 @@
+{
+  "title": "서울, 555미터",
+  "version": "astra-6.3-jamsil",
+  "fps": 24,
+  "frames": 2184,
+  "cycles_frames": 2040,
+  "archive_frames": 144,
+  "count": 216,
+  "params": {
+    "parts": 12,
+    "movie": true,
+    "width": 3840,
+    "master": true
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "end": 4,
+      "scene": 0,
+      "name": "잠실 굴착"
+    },
+    {
+      "start": 4,
+      "end": 9,
+      "scene": 1,
+      "name": "토사 굴착"
+    },
+    {
+      "start": 9,
+      "end": 13,
+      "scene": 2,
+      "name": "레미콘"
+    },
+    {
+      "start": 13,
+      "end": 18,
+      "scene": 3,
+      "name": "기초 타설"
+    },
+    {
+      "start": 18,
+      "end": 21,
+      "scene": 4,
+      "name": "매트 기초"
+    },
+    {
+      "start": 21,
+      "end": 24,
+      "scene": 2011,
+      "name": "2011.10.19"
+    },
+    {
+      "start": 24,
+      "end": 28,
+      "scene": 5,
+      "name": "지상 골조"
+    },
+    {
+      "start": 28,
+      "end": 32,
+      "scene": 6,
+      "name": "코어 거푸집"
+    },
+    {
+      "start": 32,
+      "end": 37,
+      "scene": 7,
+      "name": "철골보 인양"
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "scene": 8,
+      "name": "수직 공정"
+    },
+    {
+      "start": 44,
+      "end": 48,
+      "scene": 9,
+      "name": "유리 설치"
+    },
+    {
+      "start": 48,
+      "end": 54,
+      "scene": 10,
+      "name": "100층"
+    },
+    {
+      "start": 54,
+      "end": 58,
+      "scene": 11,
+      "name": "코어 상부"
+    },
+    {
+      "start": 58,
+      "end": 61,
+      "scene": 2015,
+      "name": "2015.10.09"
+    },
+    {
+      "start": 61,
+      "end": 66,
+      "scene": 12,
+      "name": "123층"
+    },
+    {
+      "start": 66,
+      "end": 70,
+      "scene": 13,
+      "name": "크라운"
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "scene": 14,
+      "name": "커튼월"
+    },
+    {
+      "start": 74,
+      "end": 80,
+      "scene": 15,
+      "name": "외장 마감"
+    },
+    {
+      "start": 80,
+      "end": 85,
+      "scene": 16,
+      "name": "서울"
+    },
+    {
+      "start": 85,
+      "end": 91,
+      "scene": 17,
+      "name": "2017.04.02"
+    }
+  ],
+  "renders": {
+    "day": [
+      1,
+      3,
+      5,
+      8,
+      10,
+      12,
+      15,
+      16
+    ],
+    "night": [
+      0,
+      17
+    ],
+    "native": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ]
+  }
+}

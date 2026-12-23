@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.blend1
+*.part
+
+# The films and the two saved Blender scenes. Most are over GitHub's 100 MiB limit,
+# so they are attached to the release instead.
+/versions/astra-6.2/film/Seoul 555 - 4K.mp4
+/versions/astra-6.2/film/Seoul 555 - 1080p.mp4
+/versions/astra-6.2/Seoul 555.blend
+/versions/astra-6.3/film/*.mp4
+/versions/astra-6.3/Jamsil.blend
+/versions/opus-5.6/film/*.mp4
+
+# Astra 6.2: original render clips, scenes and frames made again on this computer
+/versions/astra-6.2/build/*-native/
+/versions/astra-6.2/build/local-source/
+/versions/astra-6.2/build/review/
+
+# Astra 6.3: the bundle for AWS, and sets, logs and frames written by its scripts
+/versions/astra-6.3/work/jamsil.zip
+/versions/astra-6.3/work/*.blend
+/versions/astra-6.3/work/*.log
+/versions/astra-6.3/work/*.png
+/versions/astra-6.3/work/native/
+/versions/astra-6.3/work/staged/
+
+# Opus 5.6: Poly Haven skies, downloaded by survey/fetch_scans.py, and edit files
+/versions/opus-5.6/assets/sky/
+/versions/opus-5.6/build/

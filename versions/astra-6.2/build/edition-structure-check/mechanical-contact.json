@@ -1,0 +1,179 @@
+{
+  "source": "build/rise-previous-release/Seoul 555.blend",
+  "source_sha256": "dcb4e0368de5c1e9753209705e4cfed11d9eab19ba68545f067023395248cd58",
+  "coordinates": "Metres in the +X column-end web line of the L35 structural datum. Local x = L/2 – 0.163, L = 14.4280432883 m, y = 0, z = 0.426 m. The bore in the existing mesh is 0.029 m in diameter.",
+  "sources": [
+    {
+      "author": "W. Gibbons, M. Cruz and C. Yeo",
+      "publication": "Structural Innovations of Lotte World Tower",
+      "url": "https://www.structuremag.org/article/structural-innovations-of-lotte-world-tower/",
+      "scope": "Published engineering description of Lotte office floors and concrete core and mega-column system. No project-specific bolt detail available."
+    },
+    {
+      "author": "Lee Byung Koo, Lotte E&C",
+      "publication": "MIDAS SQUARE 24 construction presentation",
+      "url": "https://resource.midasuser.com/event/midassquare-24/sessionid2",
+      "scope": "Construction stages and structural sequence. The worked angle, platform, tools and fastener rotation are reconstructed for the film."
+    }
+  ],
+  "native_action": {
+    "2353": "seated flange remains at zero vertical bearing clearance",
+    "2366": "driver begins approach",
+    "2389": "cut on wrist advance to open tool-side macro",
+    "2402": "socket engagement",
+    "2405": "impact rotation begins",
+    "2444": "nut meets washer",
+    "2451": "tool draw-off begins",
+    "2467": "threads and seated nut exposed"
+  },
+  "licensing": "No external assets added. Existing CC0 HM08 anatomy, Poly Haven material scans and the operator wardrobe are instanced in the source. Skin and contact animation are newly authored.",
+  "metrics": [
+    {
+      "f": 2353,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.125,
+      "nut_to_washer": 0.00975,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 2049
+        },
+        "R": {
+          "distance_minimum_mm": 0.0,
+          "points_within_3mm": 2357
+        }
+      },
+      "boot_L_support_mm": 0.008,
+      "boot_R_support_mm": 0.008
+    },
+    {
+      "f": 2378,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.09312,
+      "nut_to_washer": 0.00975,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.002,
+          "points_within_3mm": 2048
+        },
+        "R": {
+          "distance_minimum_mm": 0.0,
+          "points_within_3mm": 2355
+        }
+      },
+      "boot_L_support_mm": 0.008,
+      "boot_R_support_mm": 0.008
+    },
+    {
+      "f": 2409,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.04244,
+      "nut_to_washer": 0.00895,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 1988
+        },
+        "R": {
+          "distance_minimum_mm": 0.0,
+          "points_within_3mm": 2342
+        }
+      },
+      "boot_L_support_mm": 0.005,
+      "boot_R_support_mm": 0.006
+    },
+    {
+      "f": 2434,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.03728,
+      "nut_to_washer": 0.00126,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.002,
+          "points_within_3mm": 2200
+        },
+        "R": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 2416
+        }
+      },
+      "boot_L_support_mm": 0.008,
+      "boot_R_support_mm": 0.008
+    },
+    {
+      "f": 2453,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.03944,
+      "nut_to_washer": 0.0,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.002,
+          "points_within_3mm": 2065
+        },
+        "R": {
+          "distance_minimum_mm": 0.0,
+          "points_within_3mm": 2359
+        }
+      },
+      "boot_L_support_mm": -0.011,
+      "boot_R_support_mm": 0.005
+    },
+    {
+      "f": 2472,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.125,
+      "nut_to_washer": 0.0,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 2050
+        },
+        "R": {
+          "distance_minimum_mm": 0.0,
+          "points_within_3mm": 2356
+        }
+      },
+      "boot_L_support_mm": 0.007,
+      "boot_R_support_mm": 0.008
+    },
+    {
+      "f": 2496,
+      "hat_column": 0,
+      "hat_flange": 0,
+      "body_column": 0,
+      "body_flange": 0,
+      "drive_axis_y": 0.125,
+      "nut_to_washer": 0.0,
+      "glove_and_grip": {
+        "L": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 2049
+        },
+        "R": {
+          "distance_minimum_mm": 0.001,
+          "points_within_3mm": 2357
+        }
+      },
+      "boot_L_support_mm": 0.008,
+      "boot_R_support_mm": 0.008
+    }
+  ]
+}

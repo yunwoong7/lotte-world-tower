@@ -1,0 +1,46 @@
+{
+  "geometry_sha256": "f3870ffa9c50e124afba5db66f2cc141d9f986b6ecfef8d828fdc5419b41de66",
+  "native_range": [
+    2005,
+    2196
+  ],
+  "rows": 43,
+  "shallow_sheet_weld_foot_checks": 6,
+  "occlusion_samples": {
+    "2005": {
+      "sheet_centre": [
+        3.435000419616699,
+        -3.0450010299682617,
+        1.4919891357421875
+      ]
+    },
+    "2057": {
+      "sheet_centre": [
+        3.255000114440918,
+        -2.2450008392333984,
+        0.85198974609375
+      ]
+    },
+    "2075": {
+      "wet_above_chords": 3,
+      "uncovered_samples": 317
+    },
+    "2115": {
+      "wet_above_chords": 13,
+      "uncovered_samples": 307
+    },
+    "2160": {
+      "wet_above_chords": 48,
+      "uncovered_samples": 272
+    },
+    "2196": {
+      "sheet_centre": [
+        3.255000114440918,
+        -2.2450008392333984,
+        0.85198974609375
+      ],
+      "wet_above_chords": 64,
+      "uncovered_samples": 256
+    }
+  }
+}

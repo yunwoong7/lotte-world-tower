@@ -1,0 +1,192 @@
+{
+  "blend": "build/worker-source/Seoul 555.blend",
+  "native_scene": "서울, 555미터 | Lotte World Tower",
+  "units": "millimetres of surface distance unless noted",
+  "source_mesh_vertices": 13380,
+  "sample_native_frames": [
+    481,
+    505,
+    526,
+    549,
+    570
+  ],
+  "corresponding_release_frames": [
+    649,
+    673,
+    694,
+    717,
+    738
+  ],
+  "glove_knit_compression": "The signed left glove-to-plate minimum may be negative where the deformable glove pad enters the rigid plane. Contact counts and unsigned ratchet gaps are reported separately.",
+  "topology": {
+    "L": {
+      "connected": true,
+      "shoulder_vertex": 8047,
+      "distal_middle_finger_vertex": 8782,
+      "shortest_mesh_edge_path_length": 55,
+      "ordered_waypoints": {
+        "upperarm01.L": 8280,
+        "lowerarm01.L": 10047,
+        "wrist.L": 10217,
+        "finger3-1.L": 9501,
+        "finger3-3.L": 8782
+      },
+      "edge_counts_between_shoulder_elbow_wrist_finger_root_and_tip": [
+        16,
+        11,
+        13,
+        16
+      ]
+    },
+    "R": {
+      "connected": true,
+      "shoulder_vertex": 1355,
+      "distal_middle_finger_vertex": 2114,
+      "shortest_mesh_edge_path_length": 55,
+      "ordered_waypoints": {
+        "upperarm01.R": 1608,
+        "lowerarm01.R": 3379,
+        "wrist.R": 3549,
+        "finger3-1.R": 2833,
+        "finger3-3.R": 2114
+      },
+      "edge_counts_between_shoulder_elbow_wrist_finger_root_and_tip": [
+        16,
+        11,
+        13,
+        16
+      ]
+    }
+  },
+  "maximum_ik_reach_residual_metres": {
+    "foot.R": 0,
+    "foot.L": 0,
+    "wrist.R": 0,
+    "wrist.L": 0
+  },
+  "tool_and_foot_contacts": {
+    "481": {
+      "plate min mm": -3.74,
+      "plate vertices within 4mm": 743,
+      "handle min gap mm": 0.0,
+      "grip vertices within 2mm": 693,
+      "boot L": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      },
+      "boot R": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      }
+    },
+    "505": {
+      "plate min mm": -3.74,
+      "plate vertices within 4mm": 743,
+      "handle min gap mm": 0.0,
+      "grip vertices within 2mm": 694,
+      "boot L": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 16,
+        "touching_within_0_1_mm": true
+      },
+      "boot R": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 16,
+        "touching_within_0_1_mm": true
+      }
+    },
+    "526": {
+      "plate min mm": -3.74,
+      "plate vertices within 4mm": 743,
+      "handle min gap mm": 0.0,
+      "grip vertices within 2mm": 693,
+      "boot L": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      },
+      "boot R": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      }
+    },
+    "549": {
+      "plate min mm": -3.74,
+      "plate vertices within 4mm": 743,
+      "handle min gap mm": 0.008,
+      "grip vertices within 2mm": 694,
+      "boot L": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 16,
+        "touching_within_0_1_mm": true
+      },
+      "boot R": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      }
+    },
+    "570": {
+      "plate min mm": -3.74,
+      "plate vertices within 4mm": 743,
+      "handle min gap mm": 0.0,
+      "grip vertices within 2mm": 693,
+      "boot L": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      },
+      "boot R": {
+        "minimum_outsole_to_board_mm": 0.008,
+        "lowest_outsole_z_m": 0.031539,
+        "intersected_materials": [
+          "On site | split-grain scaffold board"
+        ],
+        "rays_with_surface_hits": 15,
+        "touching_within_0_1_mm": true
+      }
+    }
+  },
+  "method": "Shoulder and middle distal phalanx selected by weight >0.60; connected path counted over actual original surface edges. Contact samples use the evaluated subdivided glove and the transformed ratchet surface. Left glove compares to the top within the coupon footprint. Ray casts from the evaluated nearest boot outsole vertices hit the actual platform mesh at their XY position.",
+  "blend_sha256": "680de80417a67e182b88ef88d2795479f02f6bf1e40e0e7ddc10c95c56f854c2",
+  "verified_native_package": true
+}

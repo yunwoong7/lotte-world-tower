@@ -1,0 +1,42 @@
+{
+  "source_sha256": "2d2a8a6ef097cbf7914e4c2875edbed494678c536fd166f169ee95e704f8c6ea",
+  "aws_job": "e45c2ebda62541ee",
+  "decoded_native_frames": 708,
+  "within_shot_pairs": 700,
+  "all_frames_playback": "all-updated-frames.mp4",
+  "all_frames_playback_sha256": "bf0dfca412982db6a3211c3a67449115a02265a5bf983b0918d71236c9ecdaa3",
+  "rows_of_keyframes": "rendered-shots.jpg",
+  "contact_sha256": "2c7d2e7e18474c50cc66ab6f5743e73d19af97002f890e6dd758e7fa4b583ef4",
+  "matching_local_cloud_frames": 18,
+  "minimum_global_luma_correlation": 0.990554,
+  "temporal_review": [
+    {
+      "native_frames": [
+        1747,
+        1748,
+        1749,
+        1750,
+        1751,
+        1752
+      ],
+      "detail": "core-excursion-detail.jpg",
+      "finding": "At 1748 the shot cuts to the fixed camera. The form climbs continuously past static ties and adjacent cloth. No global light excursion or hidden wall."
+    },
+    {
+      "native_frames": [
+        2051,
+        2052,
+        2053,
+        2054,
+        2055,
+        2056,
+        2057,
+        2058,
+        2059
+      ],
+      "detail": "deck-excursion-detail.jpg",
+      "finding": "Continuous camera tracking and panel descent. Crossing sunlit steel and zinc edges exceed the temporal threshold. The truss, sling and neighboring bars persist."
+    }
+  ],
+  "unresolved_findings": []
+}

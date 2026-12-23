@@ -166,11 +166,11 @@ Width between opposite faces, in metres:
 | 0 m | 71.7 | 71.6 | 76.0 |
 | 100 m | 71.7 | 71.5 | 70.3 |
 | 200 m | 68.8 | 69.9 | 63.0 |
-| 300 m | 60.8 | 60.3 | 54.1 |
+| 300 m | 60.8 | 60.3 | 54.0 |
 | 400 m | 44.9 | 44.4 | 43.5 |
 | 430 m | 39.4 | 39.1 | 40.0 |
 
-The drawing is the elevation on [page 21 of the structural designers' presentation][p21]. Astra 6.2 did not use it. It read its widths from the elevation published by the architect, and still stays within 1.2 m of the drawing up to 430 m, so the two sources support each other. Astra 6.3 uses a formula. Its base is 4 m too wide and at 270 m the tower is 7 m too narrow, so it looks slimmer in the fixed view. No drawing covers the part above 430 m. Opus 5.6 measured that part from a site photograph taken in 2016.
+The drawing is the elevation on [page 21 of the structural designers' presentation][p21]. Astra 6.2 did not use it. It read its widths from the elevation published by the architect, and still stays within 1.2 m of the drawing up to 430 m, so the two sources support each other. Astra 6.3 uses a formula. Its base is 4 m too wide and at 270 m the tower is 7 m too narrow, so it looks slimmer in the fixed view. The floor plans stop at 392 m, so above that Opus 5.6 measured the diagonal width and the opening at the seam from a site photograph taken in 2016.
 
 ### Core, floors and glass
 
